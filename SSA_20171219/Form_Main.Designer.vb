@@ -23,84 +23,6 @@ Partial Class Form_Main
         Me.OFD_Projekt = New System.Windows.Forms.OpenFileDialog()
         Me.Panel2 = New System.Windows.Forms.Panel()
         Me.Panel_SSA_3_b = New System.Windows.Forms.Panel()
-        Me.Panel_SSA_Koerper_Pegel_b = New System.Windows.Forms.Panel()
-        Me.Panel_SSA_Nutzer_Pegel_b = New System.Windows.Forms.Panel()
-        Me.Panel_SSA_NutzerKoerper_b = New System.Windows.Forms.Panel()
-        Me.Panel_SSA_2_b = New System.Windows.Forms.Panel()
-        Me.Panel_SSA_Tuere_Untersuchung_b = New System.Windows.Forms.Panel()
-        Me.Panel_SSA_Tueren_b = New System.Windows.Forms.Panel()
-        Me.Panel_SSA_TS_BLLT_Prognose_b = New System.Windows.Forms.Panel()
-        Me.Panel_SSA_TS_BLLT_Messung_b = New System.Windows.Forms.Panel()
-        Me.Panel_SSA_TS_BLLT_b = New System.Windows.Forms.Panel()
-        Me.Panel_SSA_TS_TPHf_Prognose_b = New System.Windows.Forms.Panel()
-        Me.Panel_SSA_TS_TPHf_Messung_b = New System.Windows.Forms.Panel()
-        Me.Panel_SSA_TS_TPHf_b = New System.Windows.Forms.Panel()
-        Me.Panel_SSA_TS_D_Prognose_b = New System.Windows.Forms.Panel()
-        Me.Panel_SSA_TS_D_Messung_b = New System.Windows.Forms.Panel()
-        Me.Panel_SSA_TS_D_b = New System.Windows.Forms.Panel()
-        Me.Panel_SSA_LS_D_Prognose_b = New System.Windows.Forms.Panel()
-        Me.Panel_SSA_LS_D_Messung_b = New System.Windows.Forms.Panel()
-        Me.Panel_SSA_LS_D_b = New System.Windows.Forms.Panel()
-        Me.Panel_SSA_LS_W_Prognose_b = New System.Windows.Forms.Panel()
-        Me.Panel_SSA_LS_W_Messung_b = New System.Windows.Forms.Panel()
-        Me.Panel_SSA_1_b = New System.Windows.Forms.Panel()
-        Me.TextBox19 = New System.Windows.Forms.TextBox()
-        Me.OFD_Grundriss = New System.Windows.Forms.OpenFileDialog()
-        Me.HelpProvider1 = New System.Windows.Forms.HelpProvider()
-        Me.PrintDialog1 = New System.Windows.Forms.PrintDialog()
-        Me.PrintDocument1 = New System.Drawing.Printing.PrintDocument()
-        Me.PrintPreviewDialog1 = New System.Windows.Forms.PrintPreviewDialog()
-        Me.PageSetupDialog1 = New System.Windows.Forms.PageSetupDialog()
-        Me.MenuStrip1 = New System.Windows.Forms.MenuStrip()
-        Me.ProjektToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
-        Me.Untermenue_Projekt_Neu = New System.Windows.Forms.ToolStripMenuItem()
-        Me.Untermenue_Projekt_Laden = New System.Windows.Forms.ToolStripMenuItem()
-        Me.TSMI_ExcelProjektLaden = New System.Windows.Forms.ToolStripMenuItem()
-        Me.ToolStripMenuItem1 = New System.Windows.Forms.ToolStripSeparator()
-        Me.Untermenue_Projekt_Entfernen = New System.Windows.Forms.ToolStripMenuItem()
-        Me.Untermenue_Projekt_Schliessen = New System.Windows.Forms.ToolStripMenuItem()
-        Me.ToolStripMenuItem2 = New System.Windows.Forms.ToolStripSeparator()
-        Me.Untermenue_Projekt_Speichern = New System.Windows.Forms.ToolStripMenuItem()
-        Me.Untermenue_Projekt_SpeichernUnter = New System.Windows.Forms.ToolStripMenuItem()
-        Me.ToolStripMenuItem3 = New System.Windows.Forms.ToolStripSeparator()
-        Me.Untermenue_Projekt_Beenden = New System.Windows.Forms.ToolStripMenuItem()
-        Me.TSMI_Bearbeiten = New System.Windows.Forms.ToolStripMenuItem()
-        Me.GrundrissHinzufügenToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
-        Me.TSMI_Grundriss_Hinzufuegen = New System.Windows.Forms.ToolStripMenuItem()
-        Me.ToolStripMenuItem5 = New System.Windows.Forms.ToolStripSeparator()
-        Me.TSMI_Grundriss_Drehen = New System.Windows.Forms.ToolStripMenuItem()
-        Me.TSMI_Grundriss_Entfernen = New System.Windows.Forms.ToolStripMenuItem()
-        Me.TSMI_Aussteller = New System.Windows.Forms.ToolStripMenuItem()
-        Me.ToolStripMenuItem6 = New System.Windows.Forms.ToolStripSeparator()
-        Me.TSMI_EingabeLeeren = New System.Windows.Forms.ToolStripMenuItem()
-        Me.TSMI_Drucken = New System.Windows.Forms.ToolStripMenuItem()
-        Me.TSMI_SeiteEinrichten = New System.Windows.Forms.ToolStripMenuItem()
-        Me.TSMI_Druckvorschau = New System.Windows.Forms.ToolStripMenuItem()
-        Me.TSMI_SchallschutzausweisDrucken = New System.Windows.Forms.ToolStripMenuItem()
-        Me.ToolStripMenuItem4 = New System.Windows.Forms.ToolStripMenuItem()
-        Me.TSMI_DirekteHilfe = New System.Windows.Forms.ToolStripMenuItem()
-        Me.TSMI_DEGA = New System.Windows.Forms.ToolStripMenuItem()
-        Me.ToolStripMenuItem8 = New System.Windows.Forms.ToolStripSeparator()
-        Me.TSMI_Handbuch = New System.Windows.Forms.ToolStripMenuItem()
-        Me.ToolStripMenuItem7 = New System.Windows.Forms.ToolStripMenuItem()
-        Me.ToolStrip1 = New System.Windows.Forms.ToolStrip()
-        Me.ToolStripSeparator1 = New System.Windows.Forms.ToolStripSeparator()
-        Me.ToolStripLabel1 = New System.Windows.Forms.ToolStripLabel()
-        Me.TabControl1 = New System.Windows.Forms.TabControl()
-        Me.TabPage1 = New System.Windows.Forms.TabPage()
-        Me.Panel33 = New System.Windows.Forms.Panel()
-        Me.TabPage2 = New System.Windows.Forms.TabPage()
-        Me.TabPage3 = New System.Windows.Forms.TabPage()
-        Me.OFD_XLS = New System.Windows.Forms.OpenFileDialog()
-        Me.Panel_Status = New System.Windows.Forms.Panel()
-        Me.TableLayoutPanel1 = New System.Windows.Forms.TableLayoutPanel()
-        Me.Label27 = New System.Windows.Forms.Label()
-        Me.Label23 = New System.Windows.Forms.Label()
-        Me.Label22 = New System.Windows.Forms.Label()
-        Me.Label_Status_SA_Klasse = New System.Windows.Forms.Label()
-        Me.Label28 = New System.Windows.Forms.Label()
-        Me.Label_Status_Klasse = New System.Windows.Forms.Label()
-        Me.Label_Status_BSS_Klasse = New System.Windows.Forms.Label()
         Me.Panel_SSA_3 = New System.Windows.Forms.Panel()
         Me.Button_Tab_NHZ = New System.Windows.Forms.Button()
         Me.Panel6 = New System.Windows.Forms.Panel()
@@ -141,16 +63,20 @@ Partial Class Form_Main
         Me.Button_Nachbar_3 = New System.Windows.Forms.Button()
         Me.Button_Nachbar_1 = New System.Windows.Forms.Button()
         Me.Button_Nachbar_2 = New System.Windows.Forms.Button()
+        Me.Panel_SSA_Koerper_Pegel_b = New System.Windows.Forms.Panel()
         Me.Panel_SSA_Koerper_Pegel = New System.Windows.Forms.Panel()
         Me.Label_Help_Koerper = New System.Windows.Forms.Label()
         Me.CB_Koerper_L = New System.Windows.Forms.ComboBox()
+        Me.Panel_SSA_Nutzer_Pegel_b = New System.Windows.Forms.Panel()
         Me.Panel_SSA_Nutzer_Pegel = New System.Windows.Forms.Panel()
         Me.Label_Help_Nutzer = New System.Windows.Forms.Label()
         Me.CB_Nutzer_L = New System.Windows.Forms.ComboBox()
+        Me.Panel_SSA_NutzerKoerper_b = New System.Windows.Forms.Panel()
         Me.Panel_SSA_NutzerKoerper_ProgMes = New System.Windows.Forms.Panel()
         Me.Panel12 = New System.Windows.Forms.Panel()
         Me.Button_NutzerKoerper_Messung = New System.Windows.Forms.Button()
         Me.Button_NutzerKoerper_Prognose = New System.Windows.Forms.Button()
+        Me.Panel_SSA_2_b = New System.Windows.Forms.Panel()
         Me.Panel_SSA_2 = New System.Windows.Forms.Panel()
         Me.CB_Wasser_L = New System.Windows.Forms.ComboBox()
         Me.Button_Tab_Nutzer = New System.Windows.Forms.Button()
@@ -180,10 +106,12 @@ Partial Class Form_Main
         Me.Button_Aussenbauteile_oN = New System.Windows.Forms.Button()
         Me.Button_Aussenbauteile_DINPlus = New System.Windows.Forms.Button()
         Me.Button_Aussenbauteile_DIN = New System.Windows.Forms.Button()
+        Me.Panel_SSA_Tuere_Untersuchung_b = New System.Windows.Forms.Panel()
         Me.Panel_SSA_Tuere_Untersuchung = New System.Windows.Forms.Panel()
         Me.NUD_Tuer_R = New System.Windows.Forms.NumericUpDown()
         Me.Button_Tuere_Pruefzeugnis = New System.Windows.Forms.Button()
         Me.Button_Tuere_Messung = New System.Windows.Forms.Button()
+        Me.Panel_SSA_Tueren_b = New System.Windows.Forms.Panel()
         Me.Panel_SSA_Tueren = New System.Windows.Forms.Panel()
         Me.Button_Tab_Tueren = New System.Windows.Forms.Button()
         Me.Label_Help_LS_Tuer = New System.Windows.Forms.Label()
@@ -192,6 +120,7 @@ Partial Class Form_Main
         Me.Button_Tueren_Diele = New System.Windows.Forms.Button()
         Me.Button_Tuere_nv = New System.Windows.Forms.Button()
         Me.Button_Tuere_Aufenthaltsraum = New System.Windows.Forms.Button()
+        Me.Panel_SSA_TS_BLLT_Prognose_b = New System.Windows.Forms.Panel()
         Me.Panel_SSA_TS_BLT_Prognose = New System.Windows.Forms.Panel()
         Me.Panel36 = New System.Windows.Forms.Panel()
         Me.Button_TS_Terrasse_Prog_mit = New System.Windows.Forms.Button()
@@ -212,6 +141,7 @@ Partial Class Form_Main
         Me.Label_Help_TS_BLLT_P_L = New System.Windows.Forms.Label()
         Me.NUD_TS_BLLT_Prog_Ba_C = New System.Windows.Forms.NumericUpDown()
         Me.NUD_TS_BLLT_Prog_Ba_L = New System.Windows.Forms.NumericUpDown()
+        Me.Panel_SSA_TS_BLLT_Messung_b = New System.Windows.Forms.Panel()
         Me.Panel_SSA_TS_BLLT_Messung = New System.Windows.Forms.Panel()
         Me.Label_Help_TS_BLLT_M_L = New System.Windows.Forms.Label()
         Me.Label_Help_TS_BLLT_AnzM = New System.Windows.Forms.Label()
@@ -276,6 +206,7 @@ Partial Class Form_Main
         Me.Button_TS_BLLT_M_3 = New System.Windows.Forms.Button()
         Me.Button_TS_BLLT_M_6 = New System.Windows.Forms.Button()
         Me.Button_TS_BLLT_M_5 = New System.Windows.Forms.Button()
+        Me.Panel_SSA_TS_BLLT_b = New System.Windows.Forms.Panel()
         Me.Panel_SSA_TS_BLLT = New System.Windows.Forms.Panel()
         Me.Button_Tab_TS_BLLT = New System.Windows.Forms.Button()
         Me.Panel20 = New System.Windows.Forms.Panel()
@@ -283,6 +214,7 @@ Partial Class Form_Main
         Me.Button_TS_BLLT_Prognose = New System.Windows.Forms.Button()
         Me.Button_TS_BLLT_Messung = New System.Windows.Forms.Button()
         Me.Button_TS_BLLT_nv = New System.Windows.Forms.Button()
+        Me.Panel_SSA_TS_TPHf_Prognose_b = New System.Windows.Forms.Panel()
         Me.Panel_SSA_TS_TPLH_Prognose = New System.Windows.Forms.Panel()
         Me.Panel31 = New System.Windows.Forms.Panel()
         Me.Button_TS_Treppe_Prog_mit = New System.Windows.Forms.Button()
@@ -309,6 +241,7 @@ Partial Class Form_Main
         Me.NUD_TS_TPLH_Prog_T_C = New System.Windows.Forms.NumericUpDown()
         Me.NUD_TS_TPLH_Prog_L_L = New System.Windows.Forms.NumericUpDown()
         Me.NUD_TS_TPLH_Prog_T_L = New System.Windows.Forms.NumericUpDown()
+        Me.Panel_SSA_TS_TPHf_Messung_b = New System.Windows.Forms.Panel()
         Me.Panel_SSA_TS_TPHf_Messung = New System.Windows.Forms.Panel()
         Me.Label_Help_TS_TPH_M_L = New System.Windows.Forms.Label()
         Me.Label_Help_TS_TPH_AnzM = New System.Windows.Forms.Label()
@@ -379,6 +312,7 @@ Partial Class Form_Main
         Me.Button_TS_TPH_M_3 = New System.Windows.Forms.Button()
         Me.Button_TS_TPH_M_6 = New System.Windows.Forms.Button()
         Me.Button_TS_TPH_M_5 = New System.Windows.Forms.Button()
+        Me.Panel_SSA_TS_TPHf_b = New System.Windows.Forms.Panel()
         Me.Panel_SSA_TS_TPHf = New System.Windows.Forms.Panel()
         Me.Button_Tab_TS_TPH = New System.Windows.Forms.Button()
         Me.Panel19 = New System.Windows.Forms.Panel()
@@ -386,6 +320,7 @@ Partial Class Form_Main
         Me.Button_TS_TPH_Prognose = New System.Windows.Forms.Button()
         Me.Button_TS_TPH_Messung = New System.Windows.Forms.Button()
         Me.Button_TS_TPH_nv = New System.Windows.Forms.Button()
+        Me.Panel_SSA_TS_D_Prognose_b = New System.Windows.Forms.Panel()
         Me.Panel_SSA_TS_D_Prognose = New System.Windows.Forms.Panel()
         Me.Panel38 = New System.Windows.Forms.Panel()
         Me.Button_TS_D_Prog_mit = New System.Windows.Forms.Button()
@@ -396,6 +331,7 @@ Partial Class Form_Main
         Me.Label_Help_TS_D_P_L = New System.Windows.Forms.Label()
         Me.NUD_TS_D_Prog_C = New System.Windows.Forms.NumericUpDown()
         Me.NUD_TS_D_Prog_L = New System.Windows.Forms.NumericUpDown()
+        Me.Panel_SSA_TS_D_Messung_b = New System.Windows.Forms.Panel()
         Me.Panel_SSA_TS_D_Messung = New System.Windows.Forms.Panel()
         Me.Button_TS_D_MV_kleiner = New System.Windows.Forms.Button()
         Me.Button_TS_D_MV_groesser = New System.Windows.Forms.Button()
@@ -440,6 +376,7 @@ Partial Class Form_Main
         Me.Button_TS_D_M_3 = New System.Windows.Forms.Button()
         Me.Button_TS_D_M_6 = New System.Windows.Forms.Button()
         Me.Button_TS_D_M_5 = New System.Windows.Forms.Button()
+        Me.Panel_SSA_TS_D_b = New System.Windows.Forms.Panel()
         Me.Panel_SSA_TS_D = New System.Windows.Forms.Panel()
         Me.Button_Tab_TS_D = New System.Windows.Forms.Button()
         Me.Label_Help_26 = New System.Windows.Forms.Label()
@@ -448,10 +385,12 @@ Partial Class Form_Main
         Me.Button_TS_D_Prognose = New System.Windows.Forms.Button()
         Me.Button_TS_D_Messung = New System.Windows.Forms.Button()
         Me.Button_TS_D_nv = New System.Windows.Forms.Button()
+        Me.Panel_SSA_LS_D_Prognose_b = New System.Windows.Forms.Panel()
         Me.Panel_SSA_LS_D_Prognose = New System.Windows.Forms.Panel()
         Me.Label_Help_LS_D_P_R = New System.Windows.Forms.Label()
         Me.NUD_LS_D_Prog_C = New System.Windows.Forms.NumericUpDown()
         Me.NUD_LS_D_Prog_R = New System.Windows.Forms.NumericUpDown()
+        Me.Panel_SSA_LS_D_Messung_b = New System.Windows.Forms.Panel()
         Me.Panel_SSA_LS_D_Messung = New System.Windows.Forms.Panel()
         Me.Label_Help_LS_D_MA = New System.Windows.Forms.Label()
         Me.Label_Help_LS_D_M_R = New System.Windows.Forms.Label()
@@ -481,6 +420,7 @@ Partial Class Form_Main
         Me.Panel_LS_D_M_6 = New System.Windows.Forms.Panel()
         Me.NUD_LS_D_Mes_R_6 = New System.Windows.Forms.NumericUpDown()
         Me.NUD_LS_D_Mes_C_6 = New System.Windows.Forms.NumericUpDown()
+        Me.Panel_SSA_LS_D_b = New System.Windows.Forms.Panel()
         Me.Panel_SSA_LS_D = New System.Windows.Forms.Panel()
         Me.Button_Tab_LS_D = New System.Windows.Forms.Button()
         Me.Panel17 = New System.Windows.Forms.Panel()
@@ -488,10 +428,12 @@ Partial Class Form_Main
         Me.Button_LS_D_Prognose = New System.Windows.Forms.Button()
         Me.Button_LS_D_Messung = New System.Windows.Forms.Button()
         Me.Button_LS_D_nv = New System.Windows.Forms.Button()
+        Me.Panel_SSA_LS_W_Prognose_b = New System.Windows.Forms.Panel()
         Me.Panel_SSA_LS_W_Prognose = New System.Windows.Forms.Panel()
         Me.Label_Help_LS_W_P_R = New System.Windows.Forms.Label()
         Me.NUD_LS_W_Prog_C = New System.Windows.Forms.NumericUpDown()
         Me.NUD_LS_W_Prog_R = New System.Windows.Forms.NumericUpDown()
+        Me.Panel_SSA_LS_W_Messung_b = New System.Windows.Forms.Panel()
         Me.Panel_SSA_LS_W_Messung = New System.Windows.Forms.Panel()
         Me.Label_Help_LS_W_M_R = New System.Windows.Forms.Label()
         Me.Label_Help_LS_W_AnzM = New System.Windows.Forms.Label()
@@ -520,6 +462,7 @@ Partial Class Form_Main
         Me.Button_LS_W_M_3 = New System.Windows.Forms.Button()
         Me.Button_LS_W_M_6 = New System.Windows.Forms.Button()
         Me.Button_LS_W_M_5 = New System.Windows.Forms.Button()
+        Me.Panel_SSA_1_b = New System.Windows.Forms.Panel()
         Me.Panel_SSA_1 = New System.Windows.Forms.Panel()
         Me.Button_DB_Antragsteller = New System.Windows.Forms.Button()
         Me.Button_Pruefdatum = New System.Windows.Forms.Button()
@@ -609,6 +552,59 @@ Partial Class Form_Main
         Me.TB_Antragsteller_Name = New System.Windows.Forms.TextBox()
         Me.Label2 = New System.Windows.Forms.Label()
         Me.Label1 = New System.Windows.Forms.Label()
+        Me.TextBox19 = New System.Windows.Forms.TextBox()
+        Me.OFD_Grundriss = New System.Windows.Forms.OpenFileDialog()
+        Me.HelpProvider1 = New System.Windows.Forms.HelpProvider()
+        Me.PrintDialog1 = New System.Windows.Forms.PrintDialog()
+        Me.PrintDocument1 = New System.Drawing.Printing.PrintDocument()
+        Me.PrintPreviewDialog1 = New System.Windows.Forms.PrintPreviewDialog()
+        Me.PageSetupDialog1 = New System.Windows.Forms.PageSetupDialog()
+        Me.MenuStrip1 = New System.Windows.Forms.MenuStrip()
+        Me.ProjektToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.Untermenue_Projekt_Neu = New System.Windows.Forms.ToolStripMenuItem()
+        Me.Untermenue_Projekt_Laden = New System.Windows.Forms.ToolStripMenuItem()
+        Me.TSMI_ExcelProjektLaden = New System.Windows.Forms.ToolStripMenuItem()
+        Me.ToolStripMenuItem1 = New System.Windows.Forms.ToolStripSeparator()
+        Me.Untermenue_Projekt_Entfernen = New System.Windows.Forms.ToolStripMenuItem()
+        Me.Untermenue_Projekt_Schliessen = New System.Windows.Forms.ToolStripMenuItem()
+        Me.ToolStripMenuItem2 = New System.Windows.Forms.ToolStripSeparator()
+        Me.Untermenue_Projekt_Speichern = New System.Windows.Forms.ToolStripMenuItem()
+        Me.Untermenue_Projekt_SpeichernUnter = New System.Windows.Forms.ToolStripMenuItem()
+        Me.ToolStripMenuItem3 = New System.Windows.Forms.ToolStripSeparator()
+        Me.Untermenue_Projekt_Beenden = New System.Windows.Forms.ToolStripMenuItem()
+        Me.TSMI_Bearbeiten = New System.Windows.Forms.ToolStripMenuItem()
+        Me.GrundrissHinzufügenToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.TSMI_Grundriss_Hinzufuegen = New System.Windows.Forms.ToolStripMenuItem()
+        Me.ToolStripMenuItem5 = New System.Windows.Forms.ToolStripSeparator()
+        Me.TSMI_Grundriss_Drehen = New System.Windows.Forms.ToolStripMenuItem()
+        Me.TSMI_Grundriss_Entfernen = New System.Windows.Forms.ToolStripMenuItem()
+        Me.TSMI_Aussteller = New System.Windows.Forms.ToolStripMenuItem()
+        Me.ToolStripMenuItem6 = New System.Windows.Forms.ToolStripSeparator()
+        Me.TSMI_EingabeLeeren = New System.Windows.Forms.ToolStripMenuItem()
+        Me.TSMI_Drucken = New System.Windows.Forms.ToolStripMenuItem()
+        Me.TSMI_SeiteEinrichten = New System.Windows.Forms.ToolStripMenuItem()
+        Me.TSMI_Druckvorschau = New System.Windows.Forms.ToolStripMenuItem()
+        Me.TSMI_SchallschutzausweisDrucken = New System.Windows.Forms.ToolStripMenuItem()
+        Me.ToolStripMenuItem4 = New System.Windows.Forms.ToolStripMenuItem()
+        Me.TSMI_DirekteHilfe = New System.Windows.Forms.ToolStripMenuItem()
+        Me.TSMI_DEGA = New System.Windows.Forms.ToolStripMenuItem()
+        Me.ToolStripMenuItem8 = New System.Windows.Forms.ToolStripSeparator()
+        Me.TSMI_Handbuch = New System.Windows.Forms.ToolStripMenuItem()
+        Me.ToolStripMenuItem7 = New System.Windows.Forms.ToolStripMenuItem()
+        Me.ToolStrip1 = New System.Windows.Forms.ToolStrip()
+        Me.TSB_Neu = New System.Windows.Forms.ToolStripButton()
+        Me.TSB_Drucken = New System.Windows.Forms.ToolStripButton()
+        Me.TSB_Oeffnen = New System.Windows.Forms.ToolStripButton()
+        Me.TSB_Speichern = New System.Windows.Forms.ToolStripButton()
+        Me.TSB_Eingabe_leeren = New System.Windows.Forms.ToolStripButton()
+        Me.TSB_Hilfe = New System.Windows.Forms.ToolStripButton()
+        Me.ToolStripSeparator1 = New System.Windows.Forms.ToolStripSeparator()
+        Me.ToolStripLabel1 = New System.Windows.Forms.ToolStripLabel()
+        Me.TSB_DEGA = New System.Windows.Forms.ToolStripButton()
+        Me.TabControl1 = New System.Windows.Forms.TabControl()
+        Me.TabPage1 = New System.Windows.Forms.TabPage()
+        Me.Panel33 = New System.Windows.Forms.Panel()
+        Me.TabPage2 = New System.Windows.Forms.TabPage()
         Me.Panel_Deckblatt = New System.Windows.Forms.Panel()
         Me.Label_Geb_Lizenznehmer = New System.Windows.Forms.Label()
         Me.PB_Geb_Logo = New System.Windows.Forms.PictureBox()
@@ -628,6 +624,7 @@ Partial Class Form_Main
         Me.Label_Geb_Bauj = New System.Windows.Forms.Label()
         Me.Label_Geb_Typ = New System.Windows.Forms.Label()
         Me.Label_Geb_Adresse = New System.Windows.Forms.Label()
+        Me.TabPage3 = New System.Windows.Forms.TabPage()
         Me.Panel_dSSA = New System.Windows.Forms.Panel()
         Me.TB_Bem_AV = New System.Windows.Forms.TextBox()
         Me.Label_NHZ = New System.Windows.Forms.Label()
@@ -818,45 +815,18 @@ Partial Class Form_Main
         Me.Label_Antragsteller_e_Strasse = New System.Windows.Forms.Label()
         Me.Label_Antragsteller_e_Zusatz = New System.Windows.Forms.Label()
         Me.Label_Antragsteller_e_Name = New System.Windows.Forms.Label()
-        Me.TSB_Neu = New System.Windows.Forms.ToolStripButton()
-        Me.TSB_Drucken = New System.Windows.Forms.ToolStripButton()
-        Me.TSB_Oeffnen = New System.Windows.Forms.ToolStripButton()
-        Me.TSB_Speichern = New System.Windows.Forms.ToolStripButton()
-        Me.TSB_Eingabe_leeren = New System.Windows.Forms.ToolStripButton()
-        Me.TSB_Hilfe = New System.Windows.Forms.ToolStripButton()
-        Me.TSB_DEGA = New System.Windows.Forms.ToolStripButton()
+        Me.OFD_XLS = New System.Windows.Forms.OpenFileDialog()
+        Me.Panel_Status = New System.Windows.Forms.Panel()
+        Me.TableLayoutPanel1 = New System.Windows.Forms.TableLayoutPanel()
+        Me.Label27 = New System.Windows.Forms.Label()
+        Me.Label23 = New System.Windows.Forms.Label()
+        Me.Label22 = New System.Windows.Forms.Label()
+        Me.Label_Status_SA_Klasse = New System.Windows.Forms.Label()
+        Me.Label28 = New System.Windows.Forms.Label()
+        Me.Label_Status_Klasse = New System.Windows.Forms.Label()
+        Me.Label_Status_BSS_Klasse = New System.Windows.Forms.Label()
         Me.Panel2.SuspendLayout
         Me.Panel_SSA_3_b.SuspendLayout
-        Me.Panel_SSA_Koerper_Pegel_b.SuspendLayout
-        Me.Panel_SSA_Nutzer_Pegel_b.SuspendLayout
-        Me.Panel_SSA_NutzerKoerper_b.SuspendLayout
-        Me.Panel_SSA_2_b.SuspendLayout
-        Me.Panel_SSA_Tuere_Untersuchung_b.SuspendLayout
-        Me.Panel_SSA_Tueren_b.SuspendLayout
-        Me.Panel_SSA_TS_BLLT_Prognose_b.SuspendLayout
-        Me.Panel_SSA_TS_BLLT_Messung_b.SuspendLayout
-        Me.Panel_SSA_TS_BLLT_b.SuspendLayout
-        Me.Panel_SSA_TS_TPHf_Prognose_b.SuspendLayout
-        Me.Panel_SSA_TS_TPHf_Messung_b.SuspendLayout
-        Me.Panel_SSA_TS_TPHf_b.SuspendLayout
-        Me.Panel_SSA_TS_D_Prognose_b.SuspendLayout
-        Me.Panel_SSA_TS_D_Messung_b.SuspendLayout
-        Me.Panel_SSA_TS_D_b.SuspendLayout
-        Me.Panel_SSA_LS_D_Prognose_b.SuspendLayout
-        Me.Panel_SSA_LS_D_Messung_b.SuspendLayout
-        Me.Panel_SSA_LS_D_b.SuspendLayout
-        Me.Panel_SSA_LS_W_Prognose_b.SuspendLayout
-        Me.Panel_SSA_LS_W_Messung_b.SuspendLayout
-        Me.Panel_SSA_1_b.SuspendLayout
-        Me.MenuStrip1.SuspendLayout
-        Me.ToolStrip1.SuspendLayout
-        Me.TabControl1.SuspendLayout
-        Me.TabPage1.SuspendLayout
-        Me.Panel33.SuspendLayout
-        Me.TabPage2.SuspendLayout
-        Me.TabPage3.SuspendLayout
-        Me.Panel_Status.SuspendLayout
-        Me.TableLayoutPanel1.SuspendLayout
         Me.Panel_SSA_3.SuspendLayout
         Me.Panel6.SuspendLayout
         Me.Panel1.SuspendLayout
@@ -867,10 +837,14 @@ Partial Class Form_Main
         Me.Panel15.SuspendLayout
         Me.Panel14.SuspendLayout
         Me.Panel13.SuspendLayout
+        Me.Panel_SSA_Koerper_Pegel_b.SuspendLayout
         Me.Panel_SSA_Koerper_Pegel.SuspendLayout
+        Me.Panel_SSA_Nutzer_Pegel_b.SuspendLayout
         Me.Panel_SSA_Nutzer_Pegel.SuspendLayout
+        Me.Panel_SSA_NutzerKoerper_b.SuspendLayout
         Me.Panel_SSA_NutzerKoerper_ProgMes.SuspendLayout
         Me.Panel12.SuspendLayout
+        Me.Panel_SSA_2_b.SuspendLayout
         Me.Panel_SSA_2.SuspendLayout
         Me.Panel24.SuspendLayout
         Me.Panel23.SuspendLayout
@@ -879,10 +853,13 @@ Partial Class Form_Main
         Me.Panel11.SuspendLayout
         Me.Panel10.SuspendLayout
         Me.Panel9.SuspendLayout
+        Me.Panel_SSA_Tuere_Untersuchung_b.SuspendLayout
         Me.Panel_SSA_Tuere_Untersuchung.SuspendLayout
         CType(Me.NUD_Tuer_R, System.ComponentModel.ISupportInitialize).BeginInit
+        Me.Panel_SSA_Tueren_b.SuspendLayout
         Me.Panel_SSA_Tueren.SuspendLayout
         Me.Panel21.SuspendLayout
+        Me.Panel_SSA_TS_BLLT_Prognose_b.SuspendLayout
         Me.Panel_SSA_TS_BLT_Prognose.SuspendLayout
         Me.Panel36.SuspendLayout
         Me.Panel35.SuspendLayout
@@ -893,6 +870,7 @@ Partial Class Form_Main
         CType(Me.NUD_TS_BLLT_Prog_Lo_L, System.ComponentModel.ISupportInitialize).BeginInit
         CType(Me.NUD_TS_BLLT_Prog_Ba_C, System.ComponentModel.ISupportInitialize).BeginInit
         CType(Me.NUD_TS_BLLT_Prog_Ba_L, System.ComponentModel.ISupportInitialize).BeginInit
+        Me.Panel_SSA_TS_BLLT_Messung_b.SuspendLayout
         Me.Panel_SSA_TS_BLLT_Messung.SuspendLayout
         Me.Panel_TS_BLLT_M_6.SuspendLayout
         Me.Panel_TS_BLLT_BT_6.SuspendLayout
@@ -919,8 +897,10 @@ Partial Class Form_Main
         CType(Me.NUD_TS_BLLT_Mes_C_1, System.ComponentModel.ISupportInitialize).BeginInit
         CType(Me.NUD_TS_BLLT_Mes_L_1, System.ComponentModel.ISupportInitialize).BeginInit
         Me.Panel_TS_BLLT_M.SuspendLayout
+        Me.Panel_SSA_TS_BLLT_b.SuspendLayout
         Me.Panel_SSA_TS_BLLT.SuspendLayout
         Me.Panel20.SuspendLayout
+        Me.Panel_SSA_TS_TPHf_Prognose_b.SuspendLayout
         Me.Panel_SSA_TS_TPLH_Prognose.SuspendLayout
         Me.Panel31.SuspendLayout
         Me.Panel30.SuspendLayout
@@ -934,6 +914,7 @@ Partial Class Form_Main
         CType(Me.NUD_TS_TPLH_Prog_T_C, System.ComponentModel.ISupportInitialize).BeginInit
         CType(Me.NUD_TS_TPLH_Prog_L_L, System.ComponentModel.ISupportInitialize).BeginInit
         CType(Me.NUD_TS_TPLH_Prog_T_L, System.ComponentModel.ISupportInitialize).BeginInit
+        Me.Panel_SSA_TS_TPHf_Messung_b.SuspendLayout
         Me.Panel_SSA_TS_TPHf_Messung.SuspendLayout
         Me.Panel_TS_TPH_M_6.SuspendLayout
         Me.Panel_TS_TPH_BT_6.SuspendLayout
@@ -960,13 +941,16 @@ Partial Class Form_Main
         CType(Me.NUD_TS_TPLH_Mes_C_1, System.ComponentModel.ISupportInitialize).BeginInit
         CType(Me.NUD_TS_TPLH_Mes_L_1, System.ComponentModel.ISupportInitialize).BeginInit
         Me.Panel_TS_TPH_M.SuspendLayout
+        Me.Panel_SSA_TS_TPHf_b.SuspendLayout
         Me.Panel_SSA_TS_TPHf.SuspendLayout
         Me.Panel19.SuspendLayout
+        Me.Panel_SSA_TS_D_Prognose_b.SuspendLayout
         Me.Panel_SSA_TS_D_Prognose.SuspendLayout
         Me.Panel38.SuspendLayout
         Me.Panel37.SuspendLayout
         CType(Me.NUD_TS_D_Prog_C, System.ComponentModel.ISupportInitialize).BeginInit
         CType(Me.NUD_TS_D_Prog_L, System.ComponentModel.ISupportInitialize).BeginInit
+        Me.Panel_SSA_TS_D_Messung_b.SuspendLayout
         Me.Panel_SSA_TS_D_Messung.SuspendLayout
         Me.Panel_TS_D_M_6.SuspendLayout
         CType(Me.NUD_TS_D_Mes_L_6, System.ComponentModel.ISupportInitialize).BeginInit
@@ -987,11 +971,14 @@ Partial Class Form_Main
         CType(Me.NUD_TS_D_Mes_L_1, System.ComponentModel.ISupportInitialize).BeginInit
         CType(Me.NUD_TS_D_Mes_C_1, System.ComponentModel.ISupportInitialize).BeginInit
         Me.Panel_TS_D_M.SuspendLayout
+        Me.Panel_SSA_TS_D_b.SuspendLayout
         Me.Panel_SSA_TS_D.SuspendLayout
         Me.Panel18.SuspendLayout
+        Me.Panel_SSA_LS_D_Prognose_b.SuspendLayout
         Me.Panel_SSA_LS_D_Prognose.SuspendLayout
         CType(Me.NUD_LS_D_Prog_C, System.ComponentModel.ISupportInitialize).BeginInit
         CType(Me.NUD_LS_D_Prog_R, System.ComponentModel.ISupportInitialize).BeginInit
+        Me.Panel_SSA_LS_D_Messung_b.SuspendLayout
         Me.Panel_SSA_LS_D_Messung.SuspendLayout
         Me.Panel_LS_D_M.SuspendLayout
         Me.Panel_LS_D_M_5.SuspendLayout
@@ -1012,11 +999,14 @@ Partial Class Form_Main
         Me.Panel_LS_D_M_6.SuspendLayout
         CType(Me.NUD_LS_D_Mes_R_6, System.ComponentModel.ISupportInitialize).BeginInit
         CType(Me.NUD_LS_D_Mes_C_6, System.ComponentModel.ISupportInitialize).BeginInit
+        Me.Panel_SSA_LS_D_b.SuspendLayout
         Me.Panel_SSA_LS_D.SuspendLayout
         Me.Panel17.SuspendLayout
+        Me.Panel_SSA_LS_W_Prognose_b.SuspendLayout
         Me.Panel_SSA_LS_W_Prognose.SuspendLayout
         CType(Me.NUD_LS_W_Prog_C, System.ComponentModel.ISupportInitialize).BeginInit
         CType(Me.NUD_LS_W_Prog_R, System.ComponentModel.ISupportInitialize).BeginInit
+        Me.Panel_SSA_LS_W_Messung_b.SuspendLayout
         Me.Panel_SSA_LS_W_Messung.SuspendLayout
         Me.Panel_LS_W_M_6.SuspendLayout
         CType(Me.NUD_LS_W_Mes_R_6, System.ComponentModel.ISupportInitialize).BeginInit
@@ -1037,6 +1027,7 @@ Partial Class Form_Main
         CType(Me.NUD_LS_W_Mes_R_1, System.ComponentModel.ISupportInitialize).BeginInit
         CType(Me.NUD_LS_W_Mes_C_1, System.ComponentModel.ISupportInitialize).BeginInit
         Me.Panel_LS_W_M.SuspendLayout
+        Me.Panel_SSA_1_b.SuspendLayout
         Me.Panel_SSA_1.SuspendLayout
         CType(Me.PB_Grundriss, System.ComponentModel.ISupportInitialize).BeginInit
         CType(Me.PB_Logo, System.ComponentModel.ISupportInitialize).BeginInit
@@ -1051,10 +1042,17 @@ Partial Class Form_Main
         Me.Panel_aF.SuspendLayout
         Me.Panel_AP.SuspendLayout
         Me.Panel_GC.SuspendLayout
+        Me.MenuStrip1.SuspendLayout
+        Me.ToolStrip1.SuspendLayout
+        Me.TabControl1.SuspendLayout
+        Me.TabPage1.SuspendLayout
+        Me.Panel33.SuspendLayout
+        Me.TabPage2.SuspendLayout
         Me.Panel_Deckblatt.SuspendLayout
         CType(Me.PB_Geb_Logo, System.ComponentModel.ISupportInitialize).BeginInit
         CType(Me.PB_Geb_Signatur, System.ComponentModel.ISupportInitialize).BeginInit
         CType(Me.PB_DB_Grundriss, System.ComponentModel.ISupportInitialize).BeginInit
+        Me.TabPage3.SuspendLayout
         Me.Panel_dSSA.SuspendLayout
         CType(Me.PB_d_Sig, System.ComponentModel.ISupportInitialize).BeginInit
         Me.Panel_Pkte_II.SuspendLayout
@@ -1065,6 +1063,8 @@ Partial Class Form_Main
         CType(Me.PB_e_Logo, System.ComponentModel.ISupportInitialize).BeginInit
         CType(Me.PB_DEGA, System.ComponentModel.ISupportInitialize).BeginInit
         CType(Me.PB_E_Sig, System.ComponentModel.ISupportInitialize).BeginInit
+        Me.Panel_Status.SuspendLayout
+        Me.TableLayoutPanel1.SuspendLayout
         Me.SuspendLayout
         '
         'OFD_Projekt
@@ -1110,633 +1110,6 @@ Partial Class Form_Main
         Me.Panel_SSA_3_b.Name = "Panel_SSA_3_b"
         Me.Panel_SSA_3_b.Size = New System.Drawing.Size(1161, 504)
         Me.Panel_SSA_3_b.TabIndex = 116
-        '
-        'Panel_SSA_Koerper_Pegel_b
-        '
-        Me.Panel_SSA_Koerper_Pegel_b.Controls.Add(Me.Panel_SSA_Koerper_Pegel)
-        Me.Panel_SSA_Koerper_Pegel_b.Dock = System.Windows.Forms.DockStyle.Top
-        Me.Panel_SSA_Koerper_Pegel_b.Location = New System.Drawing.Point(0, 2503)
-        Me.Panel_SSA_Koerper_Pegel_b.Name = "Panel_SSA_Koerper_Pegel_b"
-        Me.Panel_SSA_Koerper_Pegel_b.Size = New System.Drawing.Size(1161, 19)
-        Me.Panel_SSA_Koerper_Pegel_b.TabIndex = 115
-        '
-        'Panel_SSA_Nutzer_Pegel_b
-        '
-        Me.Panel_SSA_Nutzer_Pegel_b.Controls.Add(Me.Panel_SSA_Nutzer_Pegel)
-        Me.Panel_SSA_Nutzer_Pegel_b.Dock = System.Windows.Forms.DockStyle.Top
-        Me.Panel_SSA_Nutzer_Pegel_b.Location = New System.Drawing.Point(0, 2485)
-        Me.Panel_SSA_Nutzer_Pegel_b.Name = "Panel_SSA_Nutzer_Pegel_b"
-        Me.Panel_SSA_Nutzer_Pegel_b.Size = New System.Drawing.Size(1161, 18)
-        Me.Panel_SSA_Nutzer_Pegel_b.TabIndex = 113
-        '
-        'Panel_SSA_NutzerKoerper_b
-        '
-        Me.Panel_SSA_NutzerKoerper_b.Controls.Add(Me.Panel_SSA_NutzerKoerper_ProgMes)
-        Me.Panel_SSA_NutzerKoerper_b.Dock = System.Windows.Forms.DockStyle.Top
-        Me.Panel_SSA_NutzerKoerper_b.Location = New System.Drawing.Point(0, 2446)
-        Me.Panel_SSA_NutzerKoerper_b.Name = "Panel_SSA_NutzerKoerper_b"
-        Me.Panel_SSA_NutzerKoerper_b.Size = New System.Drawing.Size(1161, 39)
-        Me.Panel_SSA_NutzerKoerper_b.TabIndex = 114
-        '
-        'Panel_SSA_2_b
-        '
-        Me.Panel_SSA_2_b.Controls.Add(Me.Panel_SSA_2)
-        Me.Panel_SSA_2_b.Dock = System.Windows.Forms.DockStyle.Top
-        Me.Panel_SSA_2_b.Location = New System.Drawing.Point(0, 2148)
-        Me.Panel_SSA_2_b.Name = "Panel_SSA_2_b"
-        Me.Panel_SSA_2_b.Size = New System.Drawing.Size(1161, 298)
-        Me.Panel_SSA_2_b.TabIndex = 112
-        '
-        'Panel_SSA_Tuere_Untersuchung_b
-        '
-        Me.Panel_SSA_Tuere_Untersuchung_b.Controls.Add(Me.Panel_SSA_Tuere_Untersuchung)
-        Me.Panel_SSA_Tuere_Untersuchung_b.Dock = System.Windows.Forms.DockStyle.Top
-        Me.Panel_SSA_Tuere_Untersuchung_b.Location = New System.Drawing.Point(0, 2094)
-        Me.Panel_SSA_Tuere_Untersuchung_b.Name = "Panel_SSA_Tuere_Untersuchung_b"
-        Me.Panel_SSA_Tuere_Untersuchung_b.Size = New System.Drawing.Size(1161, 54)
-        Me.Panel_SSA_Tuere_Untersuchung_b.TabIndex = 111
-        '
-        'Panel_SSA_Tueren_b
-        '
-        Me.Panel_SSA_Tueren_b.Controls.Add(Me.Panel_SSA_Tueren)
-        Me.Panel_SSA_Tueren_b.Dock = System.Windows.Forms.DockStyle.Top
-        Me.Panel_SSA_Tueren_b.Location = New System.Drawing.Point(0, 2021)
-        Me.Panel_SSA_Tueren_b.Name = "Panel_SSA_Tueren_b"
-        Me.Panel_SSA_Tueren_b.Size = New System.Drawing.Size(1161, 73)
-        Me.Panel_SSA_Tueren_b.TabIndex = 110
-        '
-        'Panel_SSA_TS_BLLT_Prognose_b
-        '
-        Me.Panel_SSA_TS_BLLT_Prognose_b.Controls.Add(Me.Panel_SSA_TS_BLT_Prognose)
-        Me.Panel_SSA_TS_BLLT_Prognose_b.Dock = System.Windows.Forms.DockStyle.Top
-        Me.Panel_SSA_TS_BLLT_Prognose_b.Location = New System.Drawing.Point(0, 1941)
-        Me.Panel_SSA_TS_BLLT_Prognose_b.Name = "Panel_SSA_TS_BLLT_Prognose_b"
-        Me.Panel_SSA_TS_BLLT_Prognose_b.Size = New System.Drawing.Size(1161, 80)
-        Me.Panel_SSA_TS_BLLT_Prognose_b.TabIndex = 109
-        '
-        'Panel_SSA_TS_BLLT_Messung_b
-        '
-        Me.Panel_SSA_TS_BLLT_Messung_b.Controls.Add(Me.Panel_SSA_TS_BLLT_Messung)
-        Me.Panel_SSA_TS_BLLT_Messung_b.Dock = System.Windows.Forms.DockStyle.Top
-        Me.Panel_SSA_TS_BLLT_Messung_b.Location = New System.Drawing.Point(0, 1817)
-        Me.Panel_SSA_TS_BLLT_Messung_b.Name = "Panel_SSA_TS_BLLT_Messung_b"
-        Me.Panel_SSA_TS_BLLT_Messung_b.Size = New System.Drawing.Size(1161, 124)
-        Me.Panel_SSA_TS_BLLT_Messung_b.TabIndex = 108
-        '
-        'Panel_SSA_TS_BLLT_b
-        '
-        Me.Panel_SSA_TS_BLLT_b.Controls.Add(Me.Panel_SSA_TS_BLLT)
-        Me.Panel_SSA_TS_BLLT_b.Dock = System.Windows.Forms.DockStyle.Top
-        Me.Panel_SSA_TS_BLLT_b.Location = New System.Drawing.Point(0, 1778)
-        Me.Panel_SSA_TS_BLLT_b.Name = "Panel_SSA_TS_BLLT_b"
-        Me.Panel_SSA_TS_BLLT_b.Size = New System.Drawing.Size(1161, 39)
-        Me.Panel_SSA_TS_BLLT_b.TabIndex = 107
-        '
-        'Panel_SSA_TS_TPHf_Prognose_b
-        '
-        Me.Panel_SSA_TS_TPHf_Prognose_b.Controls.Add(Me.Panel_SSA_TS_TPLH_Prognose)
-        Me.Panel_SSA_TS_TPHf_Prognose_b.Dock = System.Windows.Forms.DockStyle.Top
-        Me.Panel_SSA_TS_TPHf_Prognose_b.Location = New System.Drawing.Point(0, 1698)
-        Me.Panel_SSA_TS_TPHf_Prognose_b.Name = "Panel_SSA_TS_TPHf_Prognose_b"
-        Me.Panel_SSA_TS_TPHf_Prognose_b.Size = New System.Drawing.Size(1161, 80)
-        Me.Panel_SSA_TS_TPHf_Prognose_b.TabIndex = 106
-        '
-        'Panel_SSA_TS_TPHf_Messung_b
-        '
-        Me.Panel_SSA_TS_TPHf_Messung_b.Controls.Add(Me.Panel_SSA_TS_TPHf_Messung)
-        Me.Panel_SSA_TS_TPHf_Messung_b.Dock = System.Windows.Forms.DockStyle.Top
-        Me.Panel_SSA_TS_TPHf_Messung_b.Location = New System.Drawing.Point(0, 1574)
-        Me.Panel_SSA_TS_TPHf_Messung_b.Name = "Panel_SSA_TS_TPHf_Messung_b"
-        Me.Panel_SSA_TS_TPHf_Messung_b.Size = New System.Drawing.Size(1161, 124)
-        Me.Panel_SSA_TS_TPHf_Messung_b.TabIndex = 105
-        '
-        'Panel_SSA_TS_TPHf_b
-        '
-        Me.Panel_SSA_TS_TPHf_b.Controls.Add(Me.Panel_SSA_TS_TPHf)
-        Me.Panel_SSA_TS_TPHf_b.Dock = System.Windows.Forms.DockStyle.Top
-        Me.Panel_SSA_TS_TPHf_b.Location = New System.Drawing.Point(0, 1535)
-        Me.Panel_SSA_TS_TPHf_b.Name = "Panel_SSA_TS_TPHf_b"
-        Me.Panel_SSA_TS_TPHf_b.Size = New System.Drawing.Size(1161, 39)
-        Me.Panel_SSA_TS_TPHf_b.TabIndex = 104
-        '
-        'Panel_SSA_TS_D_Prognose_b
-        '
-        Me.Panel_SSA_TS_D_Prognose_b.Controls.Add(Me.Panel_SSA_TS_D_Prognose)
-        Me.Panel_SSA_TS_D_Prognose_b.Dock = System.Windows.Forms.DockStyle.Top
-        Me.Panel_SSA_TS_D_Prognose_b.Location = New System.Drawing.Point(0, 1462)
-        Me.Panel_SSA_TS_D_Prognose_b.Name = "Panel_SSA_TS_D_Prognose_b"
-        Me.Panel_SSA_TS_D_Prognose_b.Size = New System.Drawing.Size(1161, 73)
-        Me.Panel_SSA_TS_D_Prognose_b.TabIndex = 103
-        '
-        'Panel_SSA_TS_D_Messung_b
-        '
-        Me.Panel_SSA_TS_D_Messung_b.Controls.Add(Me.Panel_SSA_TS_D_Messung)
-        Me.Panel_SSA_TS_D_Messung_b.Dock = System.Windows.Forms.DockStyle.Top
-        Me.Panel_SSA_TS_D_Messung_b.Location = New System.Drawing.Point(0, 1371)
-        Me.Panel_SSA_TS_D_Messung_b.Name = "Panel_SSA_TS_D_Messung_b"
-        Me.Panel_SSA_TS_D_Messung_b.Size = New System.Drawing.Size(1161, 91)
-        Me.Panel_SSA_TS_D_Messung_b.TabIndex = 102
-        '
-        'Panel_SSA_TS_D_b
-        '
-        Me.Panel_SSA_TS_D_b.Controls.Add(Me.Panel_SSA_TS_D)
-        Me.Panel_SSA_TS_D_b.Dock = System.Windows.Forms.DockStyle.Top
-        Me.Panel_SSA_TS_D_b.Location = New System.Drawing.Point(0, 1298)
-        Me.Panel_SSA_TS_D_b.Name = "Panel_SSA_TS_D_b"
-        Me.Panel_SSA_TS_D_b.Size = New System.Drawing.Size(1161, 73)
-        Me.Panel_SSA_TS_D_b.TabIndex = 101
-        '
-        'Panel_SSA_LS_D_Prognose_b
-        '
-        Me.Panel_SSA_LS_D_Prognose_b.Controls.Add(Me.Panel_SSA_LS_D_Prognose)
-        Me.Panel_SSA_LS_D_Prognose_b.Dock = System.Windows.Forms.DockStyle.Top
-        Me.Panel_SSA_LS_D_Prognose_b.Location = New System.Drawing.Point(0, 1261)
-        Me.Panel_SSA_LS_D_Prognose_b.Name = "Panel_SSA_LS_D_Prognose_b"
-        Me.Panel_SSA_LS_D_Prognose_b.Size = New System.Drawing.Size(1161, 37)
-        Me.Panel_SSA_LS_D_Prognose_b.TabIndex = 100
-        '
-        'Panel_SSA_LS_D_Messung_b
-        '
-        Me.Panel_SSA_LS_D_Messung_b.Controls.Add(Me.Panel_SSA_LS_D_Messung)
-        Me.Panel_SSA_LS_D_Messung_b.Dock = System.Windows.Forms.DockStyle.Top
-        Me.Panel_SSA_LS_D_Messung_b.Location = New System.Drawing.Point(0, 1206)
-        Me.Panel_SSA_LS_D_Messung_b.Name = "Panel_SSA_LS_D_Messung_b"
-        Me.Panel_SSA_LS_D_Messung_b.Size = New System.Drawing.Size(1161, 55)
-        Me.Panel_SSA_LS_D_Messung_b.TabIndex = 99
-        '
-        'Panel_SSA_LS_D_b
-        '
-        Me.Panel_SSA_LS_D_b.Controls.Add(Me.Panel_SSA_LS_D)
-        Me.Panel_SSA_LS_D_b.Dock = System.Windows.Forms.DockStyle.Top
-        Me.Panel_SSA_LS_D_b.Location = New System.Drawing.Point(0, 1167)
-        Me.Panel_SSA_LS_D_b.Name = "Panel_SSA_LS_D_b"
-        Me.Panel_SSA_LS_D_b.Size = New System.Drawing.Size(1161, 39)
-        Me.Panel_SSA_LS_D_b.TabIndex = 98
-        '
-        'Panel_SSA_LS_W_Prognose_b
-        '
-        Me.Panel_SSA_LS_W_Prognose_b.Controls.Add(Me.Panel_SSA_LS_W_Prognose)
-        Me.Panel_SSA_LS_W_Prognose_b.Dock = System.Windows.Forms.DockStyle.Top
-        Me.Panel_SSA_LS_W_Prognose_b.Location = New System.Drawing.Point(0, 1130)
-        Me.Panel_SSA_LS_W_Prognose_b.Name = "Panel_SSA_LS_W_Prognose_b"
-        Me.Panel_SSA_LS_W_Prognose_b.Size = New System.Drawing.Size(1161, 37)
-        Me.Panel_SSA_LS_W_Prognose_b.TabIndex = 97
-        '
-        'Panel_SSA_LS_W_Messung_b
-        '
-        Me.Panel_SSA_LS_W_Messung_b.Controls.Add(Me.Panel_SSA_LS_W_Messung)
-        Me.Panel_SSA_LS_W_Messung_b.Dock = System.Windows.Forms.DockStyle.Top
-        Me.Panel_SSA_LS_W_Messung_b.Location = New System.Drawing.Point(0, 1075)
-        Me.Panel_SSA_LS_W_Messung_b.Name = "Panel_SSA_LS_W_Messung_b"
-        Me.Panel_SSA_LS_W_Messung_b.Size = New System.Drawing.Size(1161, 55)
-        Me.Panel_SSA_LS_W_Messung_b.TabIndex = 96
-        '
-        'Panel_SSA_1_b
-        '
-        Me.Panel_SSA_1_b.Controls.Add(Me.Panel_SSA_1)
-        Me.Panel_SSA_1_b.Dock = System.Windows.Forms.DockStyle.Top
-        Me.Panel_SSA_1_b.Location = New System.Drawing.Point(0, 0)
-        Me.Panel_SSA_1_b.Name = "Panel_SSA_1_b"
-        Me.Panel_SSA_1_b.Size = New System.Drawing.Size(1161, 1075)
-        Me.Panel_SSA_1_b.TabIndex = 95
-        '
-        'TextBox19
-        '
-        Me.TextBox19.Location = New System.Drawing.Point(248, 683)
-        Me.TextBox19.Name = "TextBox19"
-        Me.TextBox19.Size = New System.Drawing.Size(376, 20)
-        Me.TextBox19.TabIndex = 29
-        '
-        'OFD_Grundriss
-        '
-        Me.OFD_Grundriss.Filter = "*.bmp; *.jpg;*.jpeg;*.gif;*.tif|*.bmp; *.jpg;*.jpeg;*.gif;*.tif"
-        Me.OFD_Grundriss.Title = "Grundriss einlesen"
-        '
-        'PrintDialog1
-        '
-        Me.PrintDialog1.Document = Me.PrintDocument1
-        Me.PrintDialog1.UseEXDialog = True
-        '
-        'PrintDocument1
-        '
-        Me.PrintDocument1.DocumentName = "Schallschutzausweis"
-        '
-        'PrintPreviewDialog1
-        '
-        Me.PrintPreviewDialog1.AutoScrollMargin = New System.Drawing.Size(0, 0)
-        Me.PrintPreviewDialog1.AutoScrollMinSize = New System.Drawing.Size(0, 0)
-        Me.PrintPreviewDialog1.ClientSize = New System.Drawing.Size(400, 300)
-        Me.PrintPreviewDialog1.Document = Me.PrintDocument1
-        Me.PrintPreviewDialog1.Enabled = True
-        Me.PrintPreviewDialog1.Icon = CType(resources.GetObject("PrintPreviewDialog1.Icon"), System.Drawing.Icon)
-        Me.PrintPreviewDialog1.Name = "PrintPreviewDialog1"
-        Me.PrintPreviewDialog1.ShowIcon = False
-        Me.PrintPreviewDialog1.Visible = False
-        '
-        'MenuStrip1
-        '
-        Me.MenuStrip1.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.ProjektToolStripMenuItem, Me.TSMI_Bearbeiten, Me.TSMI_Drucken, Me.ToolStripMenuItem4, Me.ToolStripMenuItem7})
-        Me.MenuStrip1.Location = New System.Drawing.Point(0, 0)
-        Me.MenuStrip1.Name = "MenuStrip1"
-        Me.MenuStrip1.Size = New System.Drawing.Size(1242, 24)
-        Me.MenuStrip1.TabIndex = 3
-        Me.MenuStrip1.Text = "MenuStrip1"
-        '
-        'ProjektToolStripMenuItem
-        '
-        Me.ProjektToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.Untermenue_Projekt_Neu, Me.Untermenue_Projekt_Laden, Me.TSMI_ExcelProjektLaden, Me.ToolStripMenuItem1, Me.Untermenue_Projekt_Entfernen, Me.Untermenue_Projekt_Schliessen, Me.ToolStripMenuItem2, Me.Untermenue_Projekt_Speichern, Me.Untermenue_Projekt_SpeichernUnter, Me.ToolStripMenuItem3, Me.Untermenue_Projekt_Beenden})
-        Me.ProjektToolStripMenuItem.Name = "ProjektToolStripMenuItem"
-        Me.ProjektToolStripMenuItem.Size = New System.Drawing.Size(56, 20)
-        Me.ProjektToolStripMenuItem.Text = "&Projekt"
-        '
-        'Untermenue_Projekt_Neu
-        '
-        Me.Untermenue_Projekt_Neu.Name = "Untermenue_Projekt_Neu"
-        Me.Untermenue_Projekt_Neu.ShortcutKeys = CType((System.Windows.Forms.Keys.Control Or System.Windows.Forms.Keys.N), System.Windows.Forms.Keys)
-        Me.Untermenue_Projekt_Neu.Size = New System.Drawing.Size(192, 22)
-        Me.Untermenue_Projekt_Neu.Text = "&Neues Projekt"
-        '
-        'Untermenue_Projekt_Laden
-        '
-        Me.Untermenue_Projekt_Laden.Name = "Untermenue_Projekt_Laden"
-        Me.Untermenue_Projekt_Laden.ShortcutKeys = CType((System.Windows.Forms.Keys.Control Or System.Windows.Forms.Keys.L), System.Windows.Forms.Keys)
-        Me.Untermenue_Projekt_Laden.Size = New System.Drawing.Size(192, 22)
-        Me.Untermenue_Projekt_Laden.Text = "Projekt &laden"
-        '
-        'TSMI_ExcelProjektLaden
-        '
-        Me.TSMI_ExcelProjektLaden.Enabled = False
-        Me.TSMI_ExcelProjektLaden.Name = "TSMI_ExcelProjektLaden"
-        Me.TSMI_ExcelProjektLaden.Size = New System.Drawing.Size(192, 22)
-        Me.TSMI_ExcelProjektLaden.Text = "E&xcel-Projekt laden"
-        '
-        'ToolStripMenuItem1
-        '
-        Me.ToolStripMenuItem1.Name = "ToolStripMenuItem1"
-        Me.ToolStripMenuItem1.Size = New System.Drawing.Size(189, 6)
-        '
-        'Untermenue_Projekt_Entfernen
-        '
-        Me.Untermenue_Projekt_Entfernen.Name = "Untermenue_Projekt_Entfernen"
-        Me.Untermenue_Projekt_Entfernen.Size = New System.Drawing.Size(192, 22)
-        Me.Untermenue_Projekt_Entfernen.Text = "Projekt ent&fernen"
-        '
-        'Untermenue_Projekt_Schliessen
-        '
-        Me.Untermenue_Projekt_Schliessen.Name = "Untermenue_Projekt_Schliessen"
-        Me.Untermenue_Projekt_Schliessen.Size = New System.Drawing.Size(192, 22)
-        Me.Untermenue_Projekt_Schliessen.Text = "Projekt &schließen"
-        '
-        'ToolStripMenuItem2
-        '
-        Me.ToolStripMenuItem2.Name = "ToolStripMenuItem2"
-        Me.ToolStripMenuItem2.Size = New System.Drawing.Size(189, 6)
-        '
-        'Untermenue_Projekt_Speichern
-        '
-        Me.Untermenue_Projekt_Speichern.Name = "Untermenue_Projekt_Speichern"
-        Me.Untermenue_Projekt_Speichern.ShortcutKeys = CType((System.Windows.Forms.Keys.Control Or System.Windows.Forms.Keys.S), System.Windows.Forms.Keys)
-        Me.Untermenue_Projekt_Speichern.Size = New System.Drawing.Size(192, 22)
-        Me.Untermenue_Projekt_Speichern.Text = "Speic&hern"
-        '
-        'Untermenue_Projekt_SpeichernUnter
-        '
-        Me.Untermenue_Projekt_SpeichernUnter.Name = "Untermenue_Projekt_SpeichernUnter"
-        Me.Untermenue_Projekt_SpeichernUnter.Size = New System.Drawing.Size(192, 22)
-        Me.Untermenue_Projekt_SpeichernUnter.Text = "Speichern &unter"
-        '
-        'ToolStripMenuItem3
-        '
-        Me.ToolStripMenuItem3.Name = "ToolStripMenuItem3"
-        Me.ToolStripMenuItem3.Size = New System.Drawing.Size(189, 6)
-        '
-        'Untermenue_Projekt_Beenden
-        '
-        Me.Untermenue_Projekt_Beenden.Name = "Untermenue_Projekt_Beenden"
-        Me.Untermenue_Projekt_Beenden.Size = New System.Drawing.Size(192, 22)
-        Me.Untermenue_Projekt_Beenden.Text = "&Beenden"
-        '
-        'TSMI_Bearbeiten
-        '
-        Me.TSMI_Bearbeiten.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.GrundrissHinzufügenToolStripMenuItem, Me.TSMI_Aussteller, Me.ToolStripMenuItem6, Me.TSMI_EingabeLeeren})
-        Me.TSMI_Bearbeiten.Name = "TSMI_Bearbeiten"
-        Me.TSMI_Bearbeiten.Size = New System.Drawing.Size(75, 20)
-        Me.TSMI_Bearbeiten.Text = "&Bearbeiten"
-        '
-        'GrundrissHinzufügenToolStripMenuItem
-        '
-        Me.GrundrissHinzufügenToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.TSMI_Grundriss_Hinzufuegen, Me.ToolStripMenuItem5, Me.TSMI_Grundriss_Drehen, Me.TSMI_Grundriss_Entfernen})
-        Me.GrundrissHinzufügenToolStripMenuItem.Name = "GrundrissHinzufügenToolStripMenuItem"
-        Me.GrundrissHinzufügenToolStripMenuItem.Size = New System.Drawing.Size(151, 22)
-        Me.GrundrissHinzufügenToolStripMenuItem.Text = "&Grundriss"
-        '
-        'TSMI_Grundriss_Hinzufuegen
-        '
-        Me.TSMI_Grundriss_Hinzufuegen.Name = "TSMI_Grundriss_Hinzufuegen"
-        Me.TSMI_Grundriss_Hinzufuegen.Size = New System.Drawing.Size(136, 22)
-        Me.TSMI_Grundriss_Hinzufuegen.Text = "&Hinzufügen"
-        '
-        'ToolStripMenuItem5
-        '
-        Me.ToolStripMenuItem5.Name = "ToolStripMenuItem5"
-        Me.ToolStripMenuItem5.Size = New System.Drawing.Size(133, 6)
-        '
-        'TSMI_Grundriss_Drehen
-        '
-        Me.TSMI_Grundriss_Drehen.Name = "TSMI_Grundriss_Drehen"
-        Me.TSMI_Grundriss_Drehen.Size = New System.Drawing.Size(136, 22)
-        Me.TSMI_Grundriss_Drehen.Text = "&Drehen"
-        '
-        'TSMI_Grundriss_Entfernen
-        '
-        Me.TSMI_Grundriss_Entfernen.Name = "TSMI_Grundriss_Entfernen"
-        Me.TSMI_Grundriss_Entfernen.Size = New System.Drawing.Size(136, 22)
-        Me.TSMI_Grundriss_Entfernen.Text = "&Entfernen"
-        '
-        'TSMI_Aussteller
-        '
-        Me.TSMI_Aussteller.Name = "TSMI_Aussteller"
-        Me.TSMI_Aussteller.Size = New System.Drawing.Size(151, 22)
-        Me.TSMI_Aussteller.Text = "&Aussteller"
-        '
-        'ToolStripMenuItem6
-        '
-        Me.ToolStripMenuItem6.Name = "ToolStripMenuItem6"
-        Me.ToolStripMenuItem6.Size = New System.Drawing.Size(148, 6)
-        '
-        'TSMI_EingabeLeeren
-        '
-        Me.TSMI_EingabeLeeren.Name = "TSMI_EingabeLeeren"
-        Me.TSMI_EingabeLeeren.Size = New System.Drawing.Size(151, 22)
-        Me.TSMI_EingabeLeeren.Text = "Eingabe &leeren"
-        '
-        'TSMI_Drucken
-        '
-        Me.TSMI_Drucken.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.TSMI_SeiteEinrichten, Me.TSMI_Druckvorschau, Me.TSMI_SchallschutzausweisDrucken})
-        Me.TSMI_Drucken.Name = "TSMI_Drucken"
-        Me.TSMI_Drucken.Size = New System.Drawing.Size(63, 20)
-        Me.TSMI_Drucken.Text = "&Drucken"
-        '
-        'TSMI_SeiteEinrichten
-        '
-        Me.TSMI_SeiteEinrichten.Name = "TSMI_SeiteEinrichten"
-        Me.TSMI_SeiteEinrichten.Size = New System.Drawing.Size(226, 22)
-        Me.TSMI_SeiteEinrichten.Text = "Seite einrichten"
-        '
-        'TSMI_Druckvorschau
-        '
-        Me.TSMI_Druckvorschau.Name = "TSMI_Druckvorschau"
-        Me.TSMI_Druckvorschau.Size = New System.Drawing.Size(226, 22)
-        Me.TSMI_Druckvorschau.Text = "Druckvorschau"
-        '
-        'TSMI_SchallschutzausweisDrucken
-        '
-        Me.TSMI_SchallschutzausweisDrucken.Name = "TSMI_SchallschutzausweisDrucken"
-        Me.TSMI_SchallschutzausweisDrucken.Size = New System.Drawing.Size(226, 22)
-        Me.TSMI_SchallschutzausweisDrucken.Text = "Schallschutzausweis drucken"
-        '
-        'ToolStripMenuItem4
-        '
-        Me.ToolStripMenuItem4.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.TSMI_DirekteHilfe, Me.TSMI_DEGA, Me.ToolStripMenuItem8, Me.TSMI_Handbuch})
-        Me.ToolStripMenuItem4.Name = "ToolStripMenuItem4"
-        Me.ToolStripMenuItem4.Size = New System.Drawing.Size(44, 20)
-        Me.ToolStripMenuItem4.Text = "&Hilfe"
-        '
-        'TSMI_DirekteHilfe
-        '
-        Me.TSMI_DirekteHilfe.CheckOnClick = True
-        Me.TSMI_DirekteHilfe.Name = "TSMI_DirekteHilfe"
-        Me.TSMI_DirekteHilfe.Size = New System.Drawing.Size(195, 22)
-        Me.TSMI_DirekteHilfe.Text = "direkte &Hilfe"
-        '
-        'TSMI_DEGA
-        '
-        Me.TSMI_DEGA.Name = "TSMI_DEGA"
-        Me.TSMI_DEGA.Size = New System.Drawing.Size(195, 22)
-        Me.TSMI_DEGA.Text = "&DEGA-Empfehlung 103"
-        '
-        'ToolStripMenuItem8
-        '
-        Me.ToolStripMenuItem8.Name = "ToolStripMenuItem8"
-        Me.ToolStripMenuItem8.Size = New System.Drawing.Size(192, 6)
-        '
-        'TSMI_Handbuch
-        '
-        Me.TSMI_Handbuch.Name = "TSMI_Handbuch"
-        Me.TSMI_Handbuch.Size = New System.Drawing.Size(195, 22)
-        Me.TSMI_Handbuch.Text = "Hand&buch"
-        '
-        'ToolStripMenuItem7
-        '
-        Me.ToolStripMenuItem7.Name = "ToolStripMenuItem7"
-        Me.ToolStripMenuItem7.Size = New System.Drawing.Size(12, 20)
-        '
-        'ToolStrip1
-        '
-        Me.ToolStrip1.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.TSB_Neu, Me.TSB_Drucken, Me.TSB_Oeffnen, Me.TSB_Speichern, Me.TSB_Eingabe_leeren, Me.TSB_Hilfe, Me.ToolStripSeparator1, Me.ToolStripLabel1, Me.TSB_DEGA})
-        Me.ToolStrip1.Location = New System.Drawing.Point(0, 24)
-        Me.ToolStrip1.Name = "ToolStrip1"
-        Me.ToolStrip1.Size = New System.Drawing.Size(1242, 25)
-        Me.ToolStrip1.TabIndex = 4
-        Me.ToolStrip1.Text = "ToolStrip1"
-        '
-        'ToolStripSeparator1
-        '
-        Me.ToolStripSeparator1.Name = "ToolStripSeparator1"
-        Me.ToolStripSeparator1.Size = New System.Drawing.Size(6, 25)
-        '
-        'ToolStripLabel1
-        '
-        Me.ToolStripLabel1.Name = "ToolStripLabel1"
-        Me.ToolStripLabel1.Size = New System.Drawing.Size(128, 22)
-        Me.ToolStripLabel1.Text = "DEGA-Empfehlung 103"
-        '
-        'TabControl1
-        '
-        Me.TabControl1.Controls.Add(Me.TabPage1)
-        Me.TabControl1.Controls.Add(Me.TabPage2)
-        Me.TabControl1.Controls.Add(Me.TabPage3)
-        Me.TabControl1.Controls.Add(Me.TabPage4)
-        Me.TabControl1.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.TabControl1.Location = New System.Drawing.Point(0, 136)
-        Me.TabControl1.Name = "TabControl1"
-        Me.TabControl1.SelectedIndex = 0
-        Me.TabControl1.Size = New System.Drawing.Size(1242, 605)
-        Me.TabControl1.TabIndex = 6
-        '
-        'TabPage1
-        '
-        Me.TabPage1.AutoScroll = True
-        Me.TabPage1.AutoScrollMargin = New System.Drawing.Size(1204, 1023)
-        Me.TabPage1.Controls.Add(Me.Panel33)
-        Me.TabPage1.Location = New System.Drawing.Point(4, 22)
-        Me.TabPage1.Name = "TabPage1"
-        Me.TabPage1.Padding = New System.Windows.Forms.Padding(3)
-        Me.TabPage1.Size = New System.Drawing.Size(1234, 579)
-        Me.TabPage1.TabIndex = 0
-        Me.TabPage1.Text = "Eingabe"
-        Me.TabPage1.UseVisualStyleBackColor = True
-        '
-        'Panel33
-        '
-        Me.Panel33.AutoScroll = True
-        Me.Panel33.Controls.Add(Me.Panel2)
-        Me.Panel33.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.Panel33.Location = New System.Drawing.Point(3, 3)
-        Me.Panel33.Name = "Panel33"
-        Me.Panel33.Size = New System.Drawing.Size(1228, 573)
-        Me.Panel33.TabIndex = 3
-        '
-        'TabPage2
-        '
-        Me.TabPage2.AutoScroll = True
-        Me.TabPage2.Controls.Add(Me.Panel_Deckblatt)
-        Me.TabPage2.Location = New System.Drawing.Point(4, 22)
-        Me.TabPage2.Name = "TabPage2"
-        Me.TabPage2.Padding = New System.Windows.Forms.Padding(3)
-        Me.TabPage2.Size = New System.Drawing.Size(1234, 579)
-        Me.TabPage2.TabIndex = 1
-        Me.TabPage2.Text = "Deckblatt"
-        Me.TabPage2.UseVisualStyleBackColor = True
-        '
-        'TabPage3
-        '
-        Me.TabPage3.AutoScroll = True
-        Me.TabPage3.Controls.Add(Me.Panel_dSSA)
-        Me.TabPage3.Location = New System.Drawing.Point(4, 22)
-        Me.TabPage3.Name = "TabPage3"
-        Me.TabPage3.Size = New System.Drawing.Size(1234, 579)
-        Me.TabPage3.TabIndex = 2
-        Me.TabPage3.Text = "Detaillierter Schallschutzausweis"
-        Me.TabPage3.UseVisualStyleBackColor = True
-        '
-        'OFD_XLS
-        '
-        Me.OFD_XLS.Filter = "Excel(.xls)|*.xls"
-        Me.OFD_XLS.Title = "vorhandenes Projekt öffnen"
-        '
-        'Panel_Status
-        '
-        Me.Panel_Status.Controls.Add(Me.TableLayoutPanel1)
-        Me.Panel_Status.Dock = System.Windows.Forms.DockStyle.Top
-        Me.Panel_Status.Location = New System.Drawing.Point(0, 49)
-        Me.Panel_Status.Name = "Panel_Status"
-        Me.Panel_Status.Size = New System.Drawing.Size(1242, 87)
-        Me.Panel_Status.TabIndex = 7
-        '
-        'TableLayoutPanel1
-        '
-        Me.TableLayoutPanel1.BackColor = System.Drawing.Color.White
-        Me.TableLayoutPanel1.ColumnCount = 3
-        Me.TableLayoutPanel1.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 18.02575!))
-        Me.TableLayoutPanel1.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 16.82403!))
-        Me.TableLayoutPanel1.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 65.15022!))
-        Me.TableLayoutPanel1.Controls.Add(Me.Label27, 1, 1)
-        Me.TableLayoutPanel1.Controls.Add(Me.Label23, 0, 0)
-        Me.TableLayoutPanel1.Controls.Add(Me.Label22, 0, 1)
-        Me.TableLayoutPanel1.Controls.Add(Me.Label_Status_SA_Klasse, 0, 2)
-        Me.TableLayoutPanel1.Controls.Add(Me.Label28, 2, 2)
-        Me.TableLayoutPanel1.Controls.Add(Me.Label_Status_Klasse, 1, 2)
-        Me.TableLayoutPanel1.Controls.Add(Me.Label_Status_BSS_Klasse, 2, 3)
-        Me.TableLayoutPanel1.Dock = System.Windows.Forms.DockStyle.Left
-        Me.TableLayoutPanel1.Location = New System.Drawing.Point(0, 0)
-        Me.TableLayoutPanel1.Name = "TableLayoutPanel1"
-        Me.TableLayoutPanel1.RowCount = 4
-        Me.TableLayoutPanel1.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 31.0!))
-        Me.TableLayoutPanel1.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 23.0!))
-        Me.TableLayoutPanel1.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 23.0!))
-        Me.TableLayoutPanel1.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 23.0!))
-        Me.TableLayoutPanel1.Size = New System.Drawing.Size(1166, 87)
-        Me.TableLayoutPanel1.TabIndex = 0
-        '
-        'Label27
-        '
-        Me.Label27.Anchor = CType((System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
-        Me.Label27.AutoSize = True
-        Me.Label27.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer), CType(CType(192, Byte), Integer))
-        Me.Label27.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
-        Me.TableLayoutPanel1.SetColumnSpan(Me.Label27, 2)
-        Me.Label27.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label27.Location = New System.Drawing.Point(213, 27)
-        Me.Label27.Name = "Label27"
-        Me.Label27.Size = New System.Drawing.Size(950, 18)
-        Me.Label27.TabIndex = 4
-        Me.Label27.Text = "Baulicher Schallschutz"
-        Me.Label27.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        '
-        'Label23
-        '
-        Me.Label23.Anchor = CType((System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
-        Me.Label23.AutoSize = True
-        Me.Label23.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
-        Me.TableLayoutPanel1.SetColumnSpan(Me.Label23, 3)
-        Me.Label23.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label23.Location = New System.Drawing.Point(3, 2)
-        Me.Label23.Name = "Label23"
-        Me.Label23.Size = New System.Drawing.Size(1160, 22)
-        Me.Label23.TabIndex = 1
-        Me.Label23.Text = "Gesamtbewertung"
-        Me.Label23.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        '
-        'Label22
-        '
-        Me.Label22.Anchor = CType((System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
-        Me.Label22.AutoSize = True
-        Me.Label22.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer), CType(CType(192, Byte), Integer))
-        Me.Label22.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
-        Me.Label22.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label22.Location = New System.Drawing.Point(3, 27)
-        Me.Label22.Name = "Label22"
-        Me.Label22.Size = New System.Drawing.Size(204, 18)
-        Me.Label22.TabIndex = 8
-        Me.Label22.Text = "Standort und Außenlärm"
-        Me.Label22.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        '
-        'Label_Status_SA_Klasse
-        '
-        Me.Label_Status_SA_Klasse.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
-        Me.Label_Status_SA_Klasse.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.Label_Status_SA_Klasse.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label_Status_SA_Klasse.Location = New System.Drawing.Point(3, 46)
-        Me.Label_Status_SA_Klasse.Name = "Label_Status_SA_Klasse"
-        Me.TableLayoutPanel1.SetRowSpan(Me.Label_Status_SA_Klasse, 2)
-        Me.Label_Status_SA_Klasse.Size = New System.Drawing.Size(204, 41)
-        Me.Label_Status_SA_Klasse.TabIndex = 9
-        Me.Label_Status_SA_Klasse.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
-        '
-        'Label28
-        '
-        Me.Label28.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
-        Me.Label28.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.Label28.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label28.Location = New System.Drawing.Point(409, 46)
-        Me.Label28.Name = "Label28"
-        Me.Label28.Size = New System.Drawing.Size(754, 20)
-        Me.Label28.TabIndex = 5
-        Me.Label28.Text = "zum Erreichen der nächsten Klasse erforderlich"
-        '
-        'Label_Status_Klasse
-        '
-        Me.Label_Status_Klasse.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
-        Me.Label_Status_Klasse.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.Label_Status_Klasse.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label_Status_Klasse.Location = New System.Drawing.Point(213, 46)
-        Me.Label_Status_Klasse.Name = "Label_Status_Klasse"
-        Me.TableLayoutPanel1.SetRowSpan(Me.Label_Status_Klasse, 2)
-        Me.Label_Status_Klasse.Size = New System.Drawing.Size(190, 41)
-        Me.Label_Status_Klasse.TabIndex = 6
-        Me.Label_Status_Klasse.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
-        '
-        'Label_Status_BSS_Klasse
-        '
-        Me.Label_Status_BSS_Klasse.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
-        Me.Label_Status_BSS_Klasse.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.Label_Status_BSS_Klasse.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label_Status_BSS_Klasse.Location = New System.Drawing.Point(409, 66)
-        Me.Label_Status_BSS_Klasse.Name = "Label_Status_BSS_Klasse"
-        Me.Label_Status_BSS_Klasse.Size = New System.Drawing.Size(754, 21)
-        Me.Label_Status_BSS_Klasse.TabIndex = 7
-        Me.Label_Status_BSS_Klasse.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
         '
         'Panel_SSA_3
         '
@@ -2178,6 +1551,15 @@ Partial Class Form_Main
         Me.Button_Nachbar_2.Text = "2"
         Me.Button_Nachbar_2.UseVisualStyleBackColor = False
         '
+        'Panel_SSA_Koerper_Pegel_b
+        '
+        Me.Panel_SSA_Koerper_Pegel_b.Controls.Add(Me.Panel_SSA_Koerper_Pegel)
+        Me.Panel_SSA_Koerper_Pegel_b.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Panel_SSA_Koerper_Pegel_b.Location = New System.Drawing.Point(0, 2503)
+        Me.Panel_SSA_Koerper_Pegel_b.Name = "Panel_SSA_Koerper_Pegel_b"
+        Me.Panel_SSA_Koerper_Pegel_b.Size = New System.Drawing.Size(1161, 19)
+        Me.Panel_SSA_Koerper_Pegel_b.TabIndex = 115
+        '
         'Panel_SSA_Koerper_Pegel
         '
         Me.Panel_SSA_Koerper_Pegel.BackColor = System.Drawing.SystemColors.Control
@@ -2212,6 +1594,15 @@ Partial Class Form_Main
         Me.CB_Koerper_L.Size = New System.Drawing.Size(89, 21)
         Me.CB_Koerper_L.TabIndex = 0
         '
+        'Panel_SSA_Nutzer_Pegel_b
+        '
+        Me.Panel_SSA_Nutzer_Pegel_b.Controls.Add(Me.Panel_SSA_Nutzer_Pegel)
+        Me.Panel_SSA_Nutzer_Pegel_b.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Panel_SSA_Nutzer_Pegel_b.Location = New System.Drawing.Point(0, 2485)
+        Me.Panel_SSA_Nutzer_Pegel_b.Name = "Panel_SSA_Nutzer_Pegel_b"
+        Me.Panel_SSA_Nutzer_Pegel_b.Size = New System.Drawing.Size(1161, 18)
+        Me.Panel_SSA_Nutzer_Pegel_b.TabIndex = 113
+        '
         'Panel_SSA_Nutzer_Pegel
         '
         Me.Panel_SSA_Nutzer_Pegel.BackColor = System.Drawing.SystemColors.Control
@@ -2245,6 +1636,15 @@ Partial Class Form_Main
         Me.CB_Nutzer_L.Name = "CB_Nutzer_L"
         Me.CB_Nutzer_L.Size = New System.Drawing.Size(89, 21)
         Me.CB_Nutzer_L.TabIndex = 75
+        '
+        'Panel_SSA_NutzerKoerper_b
+        '
+        Me.Panel_SSA_NutzerKoerper_b.Controls.Add(Me.Panel_SSA_NutzerKoerper_ProgMes)
+        Me.Panel_SSA_NutzerKoerper_b.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Panel_SSA_NutzerKoerper_b.Location = New System.Drawing.Point(0, 2446)
+        Me.Panel_SSA_NutzerKoerper_b.Name = "Panel_SSA_NutzerKoerper_b"
+        Me.Panel_SSA_NutzerKoerper_b.Size = New System.Drawing.Size(1161, 39)
+        Me.Panel_SSA_NutzerKoerper_b.TabIndex = 114
         '
         'Panel_SSA_NutzerKoerper_ProgMes
         '
@@ -2287,6 +1687,15 @@ Partial Class Form_Main
         Me.Button_NutzerKoerper_Prognose.TabIndex = 2
         Me.Button_NutzerKoerper_Prognose.Text = "Prognose"
         Me.Button_NutzerKoerper_Prognose.UseVisualStyleBackColor = False
+        '
+        'Panel_SSA_2_b
+        '
+        Me.Panel_SSA_2_b.Controls.Add(Me.Panel_SSA_2)
+        Me.Panel_SSA_2_b.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Panel_SSA_2_b.Location = New System.Drawing.Point(0, 2148)
+        Me.Panel_SSA_2_b.Name = "Panel_SSA_2_b"
+        Me.Panel_SSA_2_b.Size = New System.Drawing.Size(1161, 298)
+        Me.Panel_SSA_2_b.TabIndex = 112
         '
         'Panel_SSA_2
         '
@@ -2604,6 +2013,15 @@ Partial Class Form_Main
         Me.Button_Aussenbauteile_DIN.Text = "Anforderung nach DIN 4109 erfüllt"
         Me.Button_Aussenbauteile_DIN.UseVisualStyleBackColor = False
         '
+        'Panel_SSA_Tuere_Untersuchung_b
+        '
+        Me.Panel_SSA_Tuere_Untersuchung_b.Controls.Add(Me.Panel_SSA_Tuere_Untersuchung)
+        Me.Panel_SSA_Tuere_Untersuchung_b.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Panel_SSA_Tuere_Untersuchung_b.Location = New System.Drawing.Point(0, 2094)
+        Me.Panel_SSA_Tuere_Untersuchung_b.Name = "Panel_SSA_Tuere_Untersuchung_b"
+        Me.Panel_SSA_Tuere_Untersuchung_b.Size = New System.Drawing.Size(1161, 54)
+        Me.Panel_SSA_Tuere_Untersuchung_b.TabIndex = 111
+        '
         'Panel_SSA_Tuere_Untersuchung
         '
         Me.Panel_SSA_Tuere_Untersuchung.BackColor = System.Drawing.SystemColors.Control
@@ -2646,6 +2064,15 @@ Partial Class Form_Main
         Me.Button_Tuere_Messung.TabIndex = 1
         Me.Button_Tuere_Messung.Text = "Messung am Bau"
         Me.Button_Tuere_Messung.UseVisualStyleBackColor = False
+        '
+        'Panel_SSA_Tueren_b
+        '
+        Me.Panel_SSA_Tueren_b.Controls.Add(Me.Panel_SSA_Tueren)
+        Me.Panel_SSA_Tueren_b.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Panel_SSA_Tueren_b.Location = New System.Drawing.Point(0, 2021)
+        Me.Panel_SSA_Tueren_b.Name = "Panel_SSA_Tueren_b"
+        Me.Panel_SSA_Tueren_b.Size = New System.Drawing.Size(1161, 73)
+        Me.Panel_SSA_Tueren_b.TabIndex = 110
         '
         'Panel_SSA_Tueren
         '
@@ -2735,6 +2162,15 @@ Partial Class Form_Main
         Me.Button_Tuere_Aufenthaltsraum.TabIndex = 2
         Me.Button_Tuere_Aufenthaltsraum.Text = "in Aufenthaltsräume"
         Me.Button_Tuere_Aufenthaltsraum.UseVisualStyleBackColor = False
+        '
+        'Panel_SSA_TS_BLLT_Prognose_b
+        '
+        Me.Panel_SSA_TS_BLLT_Prognose_b.Controls.Add(Me.Panel_SSA_TS_BLT_Prognose)
+        Me.Panel_SSA_TS_BLLT_Prognose_b.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Panel_SSA_TS_BLLT_Prognose_b.Location = New System.Drawing.Point(0, 1941)
+        Me.Panel_SSA_TS_BLLT_Prognose_b.Name = "Panel_SSA_TS_BLLT_Prognose_b"
+        Me.Panel_SSA_TS_BLLT_Prognose_b.Size = New System.Drawing.Size(1161, 80)
+        Me.Panel_SSA_TS_BLLT_Prognose_b.TabIndex = 109
         '
         'Panel_SSA_TS_BLT_Prognose
         '
@@ -2961,6 +2397,15 @@ Partial Class Form_Main
         Me.NUD_TS_BLLT_Prog_Ba_L.Size = New System.Drawing.Size(88, 20)
         Me.NUD_TS_BLLT_Prog_Ba_L.TabIndex = 54
         Me.NUD_TS_BLLT_Prog_Ba_L.TextAlign = System.Windows.Forms.HorizontalAlignment.Right
+        '
+        'Panel_SSA_TS_BLLT_Messung_b
+        '
+        Me.Panel_SSA_TS_BLLT_Messung_b.Controls.Add(Me.Panel_SSA_TS_BLLT_Messung)
+        Me.Panel_SSA_TS_BLLT_Messung_b.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Panel_SSA_TS_BLLT_Messung_b.Location = New System.Drawing.Point(0, 1817)
+        Me.Panel_SSA_TS_BLLT_Messung_b.Name = "Panel_SSA_TS_BLLT_Messung_b"
+        Me.Panel_SSA_TS_BLLT_Messung_b.Size = New System.Drawing.Size(1161, 124)
+        Me.Panel_SSA_TS_BLLT_Messung_b.TabIndex = 108
         '
         'Panel_SSA_TS_BLLT_Messung
         '
@@ -3717,6 +3162,15 @@ Partial Class Form_Main
         Me.Button_TS_BLLT_M_5.TextAlign = System.Drawing.ContentAlignment.TopCenter
         Me.Button_TS_BLLT_M_5.UseVisualStyleBackColor = False
         '
+        'Panel_SSA_TS_BLLT_b
+        '
+        Me.Panel_SSA_TS_BLLT_b.Controls.Add(Me.Panel_SSA_TS_BLLT)
+        Me.Panel_SSA_TS_BLLT_b.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Panel_SSA_TS_BLLT_b.Location = New System.Drawing.Point(0, 1778)
+        Me.Panel_SSA_TS_BLLT_b.Name = "Panel_SSA_TS_BLLT_b"
+        Me.Panel_SSA_TS_BLLT_b.Size = New System.Drawing.Size(1161, 39)
+        Me.Panel_SSA_TS_BLLT_b.TabIndex = 107
+        '
         'Panel_SSA_TS_BLLT
         '
         Me.Panel_SSA_TS_BLLT.BackColor = System.Drawing.SystemColors.Control
@@ -3794,6 +3248,15 @@ Partial Class Form_Main
         Me.Button_TS_BLLT_nv.TabIndex = 3
         Me.Button_TS_BLLT_nv.Text = "nicht vorhanden"
         Me.Button_TS_BLLT_nv.UseVisualStyleBackColor = False
+        '
+        'Panel_SSA_TS_TPHf_Prognose_b
+        '
+        Me.Panel_SSA_TS_TPHf_Prognose_b.Controls.Add(Me.Panel_SSA_TS_TPLH_Prognose)
+        Me.Panel_SSA_TS_TPHf_Prognose_b.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Panel_SSA_TS_TPHf_Prognose_b.Location = New System.Drawing.Point(0, 1698)
+        Me.Panel_SSA_TS_TPHf_Prognose_b.Name = "Panel_SSA_TS_TPHf_Prognose_b"
+        Me.Panel_SSA_TS_TPHf_Prognose_b.Size = New System.Drawing.Size(1161, 80)
+        Me.Panel_SSA_TS_TPHf_Prognose_b.TabIndex = 106
         '
         'Panel_SSA_TS_TPLH_Prognose
         '
@@ -4088,6 +3551,15 @@ Partial Class Form_Main
         Me.NUD_TS_TPLH_Prog_T_L.Size = New System.Drawing.Size(88, 20)
         Me.NUD_TS_TPLH_Prog_T_L.TabIndex = 48
         Me.NUD_TS_TPLH_Prog_T_L.TextAlign = System.Windows.Forms.HorizontalAlignment.Right
+        '
+        'Panel_SSA_TS_TPHf_Messung_b
+        '
+        Me.Panel_SSA_TS_TPHf_Messung_b.Controls.Add(Me.Panel_SSA_TS_TPHf_Messung)
+        Me.Panel_SSA_TS_TPHf_Messung_b.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Panel_SSA_TS_TPHf_Messung_b.Location = New System.Drawing.Point(0, 1574)
+        Me.Panel_SSA_TS_TPHf_Messung_b.Name = "Panel_SSA_TS_TPHf_Messung_b"
+        Me.Panel_SSA_TS_TPHf_Messung_b.Size = New System.Drawing.Size(1161, 124)
+        Me.Panel_SSA_TS_TPHf_Messung_b.TabIndex = 105
         '
         'Panel_SSA_TS_TPHf_Messung
         '
@@ -4922,6 +4394,15 @@ Partial Class Form_Main
         Me.Button_TS_TPH_M_5.TextAlign = System.Drawing.ContentAlignment.TopCenter
         Me.Button_TS_TPH_M_5.UseVisualStyleBackColor = False
         '
+        'Panel_SSA_TS_TPHf_b
+        '
+        Me.Panel_SSA_TS_TPHf_b.Controls.Add(Me.Panel_SSA_TS_TPHf)
+        Me.Panel_SSA_TS_TPHf_b.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Panel_SSA_TS_TPHf_b.Location = New System.Drawing.Point(0, 1535)
+        Me.Panel_SSA_TS_TPHf_b.Name = "Panel_SSA_TS_TPHf_b"
+        Me.Panel_SSA_TS_TPHf_b.Size = New System.Drawing.Size(1161, 39)
+        Me.Panel_SSA_TS_TPHf_b.TabIndex = 104
+        '
         'Panel_SSA_TS_TPHf
         '
         Me.Panel_SSA_TS_TPHf.BackColor = System.Drawing.SystemColors.Control
@@ -4999,6 +4480,15 @@ Partial Class Form_Main
         Me.Button_TS_TPH_nv.TabIndex = 3
         Me.Button_TS_TPH_nv.Text = "nicht vorhanden"
         Me.Button_TS_TPH_nv.UseVisualStyleBackColor = False
+        '
+        'Panel_SSA_TS_D_Prognose_b
+        '
+        Me.Panel_SSA_TS_D_Prognose_b.Controls.Add(Me.Panel_SSA_TS_D_Prognose)
+        Me.Panel_SSA_TS_D_Prognose_b.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Panel_SSA_TS_D_Prognose_b.Location = New System.Drawing.Point(0, 1462)
+        Me.Panel_SSA_TS_D_Prognose_b.Name = "Panel_SSA_TS_D_Prognose_b"
+        Me.Panel_SSA_TS_D_Prognose_b.Size = New System.Drawing.Size(1161, 73)
+        Me.Panel_SSA_TS_D_Prognose_b.TabIndex = 103
         '
         'Panel_SSA_TS_D_Prognose
         '
@@ -5111,6 +4601,15 @@ Partial Class Form_Main
         Me.NUD_TS_D_Prog_L.Size = New System.Drawing.Size(88, 20)
         Me.NUD_TS_D_Prog_L.TabIndex = 32
         Me.NUD_TS_D_Prog_L.TextAlign = System.Windows.Forms.HorizontalAlignment.Right
+        '
+        'Panel_SSA_TS_D_Messung_b
+        '
+        Me.Panel_SSA_TS_D_Messung_b.Controls.Add(Me.Panel_SSA_TS_D_Messung)
+        Me.Panel_SSA_TS_D_Messung_b.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Panel_SSA_TS_D_Messung_b.Location = New System.Drawing.Point(0, 1371)
+        Me.Panel_SSA_TS_D_Messung_b.Name = "Panel_SSA_TS_D_Messung_b"
+        Me.Panel_SSA_TS_D_Messung_b.Size = New System.Drawing.Size(1161, 91)
+        Me.Panel_SSA_TS_D_Messung_b.TabIndex = 102
         '
         'Panel_SSA_TS_D_Messung
         '
@@ -5621,6 +5120,15 @@ Partial Class Form_Main
         Me.Button_TS_D_M_5.TextAlign = System.Drawing.ContentAlignment.TopCenter
         Me.Button_TS_D_M_5.UseVisualStyleBackColor = False
         '
+        'Panel_SSA_TS_D_b
+        '
+        Me.Panel_SSA_TS_D_b.Controls.Add(Me.Panel_SSA_TS_D)
+        Me.Panel_SSA_TS_D_b.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Panel_SSA_TS_D_b.Location = New System.Drawing.Point(0, 1298)
+        Me.Panel_SSA_TS_D_b.Name = "Panel_SSA_TS_D_b"
+        Me.Panel_SSA_TS_D_b.Size = New System.Drawing.Size(1161, 73)
+        Me.Panel_SSA_TS_D_b.TabIndex = 101
+        '
         'Panel_SSA_TS_D
         '
         Me.Panel_SSA_TS_D.BackColor = System.Drawing.SystemColors.Control
@@ -5710,6 +5218,15 @@ Partial Class Form_Main
         Me.Button_TS_D_nv.Text = "nicht vorhanden"
         Me.Button_TS_D_nv.UseVisualStyleBackColor = False
         '
+        'Panel_SSA_LS_D_Prognose_b
+        '
+        Me.Panel_SSA_LS_D_Prognose_b.Controls.Add(Me.Panel_SSA_LS_D_Prognose)
+        Me.Panel_SSA_LS_D_Prognose_b.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Panel_SSA_LS_D_Prognose_b.Location = New System.Drawing.Point(0, 1261)
+        Me.Panel_SSA_LS_D_Prognose_b.Name = "Panel_SSA_LS_D_Prognose_b"
+        Me.Panel_SSA_LS_D_Prognose_b.Size = New System.Drawing.Size(1161, 37)
+        Me.Panel_SSA_LS_D_Prognose_b.TabIndex = 100
+        '
         'Panel_SSA_LS_D_Prognose
         '
         Me.Panel_SSA_LS_D_Prognose.BackColor = System.Drawing.SystemColors.Control
@@ -5753,6 +5270,15 @@ Partial Class Form_Main
         Me.NUD_LS_D_Prog_R.Size = New System.Drawing.Size(88, 20)
         Me.NUD_LS_D_Prog_R.TabIndex = 0
         Me.NUD_LS_D_Prog_R.TextAlign = System.Windows.Forms.HorizontalAlignment.Right
+        '
+        'Panel_SSA_LS_D_Messung_b
+        '
+        Me.Panel_SSA_LS_D_Messung_b.Controls.Add(Me.Panel_SSA_LS_D_Messung)
+        Me.Panel_SSA_LS_D_Messung_b.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Panel_SSA_LS_D_Messung_b.Location = New System.Drawing.Point(0, 1206)
+        Me.Panel_SSA_LS_D_Messung_b.Name = "Panel_SSA_LS_D_Messung_b"
+        Me.Panel_SSA_LS_D_Messung_b.Size = New System.Drawing.Size(1161, 55)
+        Me.Panel_SSA_LS_D_Messung_b.TabIndex = 99
         '
         'Panel_SSA_LS_D_Messung
         '
@@ -6070,6 +5596,15 @@ Partial Class Form_Main
         Me.NUD_LS_D_Mes_C_6.TabIndex = 31
         Me.NUD_LS_D_Mes_C_6.TextAlign = System.Windows.Forms.HorizontalAlignment.Right
         '
+        'Panel_SSA_LS_D_b
+        '
+        Me.Panel_SSA_LS_D_b.Controls.Add(Me.Panel_SSA_LS_D)
+        Me.Panel_SSA_LS_D_b.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Panel_SSA_LS_D_b.Location = New System.Drawing.Point(0, 1167)
+        Me.Panel_SSA_LS_D_b.Name = "Panel_SSA_LS_D_b"
+        Me.Panel_SSA_LS_D_b.Size = New System.Drawing.Size(1161, 39)
+        Me.Panel_SSA_LS_D_b.TabIndex = 98
+        '
         'Panel_SSA_LS_D
         '
         Me.Panel_SSA_LS_D.BackColor = System.Drawing.SystemColors.Control
@@ -6148,6 +5683,15 @@ Partial Class Form_Main
         Me.Button_LS_D_nv.Text = "nicht vorhanden"
         Me.Button_LS_D_nv.UseVisualStyleBackColor = False
         '
+        'Panel_SSA_LS_W_Prognose_b
+        '
+        Me.Panel_SSA_LS_W_Prognose_b.Controls.Add(Me.Panel_SSA_LS_W_Prognose)
+        Me.Panel_SSA_LS_W_Prognose_b.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Panel_SSA_LS_W_Prognose_b.Location = New System.Drawing.Point(0, 1130)
+        Me.Panel_SSA_LS_W_Prognose_b.Name = "Panel_SSA_LS_W_Prognose_b"
+        Me.Panel_SSA_LS_W_Prognose_b.Size = New System.Drawing.Size(1161, 37)
+        Me.Panel_SSA_LS_W_Prognose_b.TabIndex = 97
+        '
         'Panel_SSA_LS_W_Prognose
         '
         Me.Panel_SSA_LS_W_Prognose.BackColor = System.Drawing.SystemColors.Control
@@ -6191,6 +5735,15 @@ Partial Class Form_Main
         Me.NUD_LS_W_Prog_R.Size = New System.Drawing.Size(88, 20)
         Me.NUD_LS_W_Prog_R.TabIndex = 0
         Me.NUD_LS_W_Prog_R.TextAlign = System.Windows.Forms.HorizontalAlignment.Right
+        '
+        'Panel_SSA_LS_W_Messung_b
+        '
+        Me.Panel_SSA_LS_W_Messung_b.Controls.Add(Me.Panel_SSA_LS_W_Messung)
+        Me.Panel_SSA_LS_W_Messung_b.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Panel_SSA_LS_W_Messung_b.Location = New System.Drawing.Point(0, 1075)
+        Me.Panel_SSA_LS_W_Messung_b.Name = "Panel_SSA_LS_W_Messung_b"
+        Me.Panel_SSA_LS_W_Messung_b.Size = New System.Drawing.Size(1161, 55)
+        Me.Panel_SSA_LS_W_Messung_b.TabIndex = 96
         '
         'Panel_SSA_LS_W_Messung
         '
@@ -6496,6 +6049,15 @@ Partial Class Form_Main
         Me.Button_LS_W_M_5.Text = "5"
         Me.Button_LS_W_M_5.TextAlign = System.Drawing.ContentAlignment.TopCenter
         Me.Button_LS_W_M_5.UseVisualStyleBackColor = False
+        '
+        'Panel_SSA_1_b
+        '
+        Me.Panel_SSA_1_b.Controls.Add(Me.Panel_SSA_1)
+        Me.Panel_SSA_1_b.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Panel_SSA_1_b.Location = New System.Drawing.Point(0, 0)
+        Me.Panel_SSA_1_b.Name = "Panel_SSA_1_b"
+        Me.Panel_SSA_1_b.Size = New System.Drawing.Size(1161, 1075)
+        Me.Panel_SSA_1_b.TabIndex = 95
         '
         'Panel_SSA_1
         '
@@ -7415,6 +6977,374 @@ Partial Class Form_Main
         Me.Label1.TabIndex = 0
         Me.Label1.Text = "Name:"
         '
+        'TextBox19
+        '
+        Me.TextBox19.Location = New System.Drawing.Point(248, 683)
+        Me.TextBox19.Name = "TextBox19"
+        Me.TextBox19.Size = New System.Drawing.Size(376, 20)
+        Me.TextBox19.TabIndex = 29
+        '
+        'OFD_Grundriss
+        '
+        Me.OFD_Grundriss.Filter = "*.bmp; *.jpg;*.jpeg;*.gif;*.tif|*.bmp; *.jpg;*.jpeg;*.gif;*.tif"
+        Me.OFD_Grundriss.Title = "Grundriss einlesen"
+        '
+        'PrintDialog1
+        '
+        Me.PrintDialog1.Document = Me.PrintDocument1
+        Me.PrintDialog1.UseEXDialog = True
+        '
+        'PrintDocument1
+        '
+        Me.PrintDocument1.DocumentName = "Schallschutzausweis"
+        '
+        'PrintPreviewDialog1
+        '
+        Me.PrintPreviewDialog1.AutoScrollMargin = New System.Drawing.Size(0, 0)
+        Me.PrintPreviewDialog1.AutoScrollMinSize = New System.Drawing.Size(0, 0)
+        Me.PrintPreviewDialog1.ClientSize = New System.Drawing.Size(400, 300)
+        Me.PrintPreviewDialog1.Document = Me.PrintDocument1
+        Me.PrintPreviewDialog1.Enabled = True
+        Me.PrintPreviewDialog1.Icon = CType(resources.GetObject("PrintPreviewDialog1.Icon"), System.Drawing.Icon)
+        Me.PrintPreviewDialog1.Name = "PrintPreviewDialog1"
+        Me.PrintPreviewDialog1.ShowIcon = False
+        Me.PrintPreviewDialog1.Visible = False
+        '
+        'MenuStrip1
+        '
+        Me.MenuStrip1.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.ProjektToolStripMenuItem, Me.TSMI_Bearbeiten, Me.TSMI_Drucken, Me.ToolStripMenuItem4, Me.ToolStripMenuItem7})
+        Me.MenuStrip1.Location = New System.Drawing.Point(0, 0)
+        Me.MenuStrip1.Name = "MenuStrip1"
+        Me.MenuStrip1.Size = New System.Drawing.Size(1242, 24)
+        Me.MenuStrip1.TabIndex = 3
+        Me.MenuStrip1.Text = "MenuStrip1"
+        '
+        'ProjektToolStripMenuItem
+        '
+        Me.ProjektToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.Untermenue_Projekt_Neu, Me.Untermenue_Projekt_Laden, Me.TSMI_ExcelProjektLaden, Me.ToolStripMenuItem1, Me.Untermenue_Projekt_Entfernen, Me.Untermenue_Projekt_Schliessen, Me.ToolStripMenuItem2, Me.Untermenue_Projekt_Speichern, Me.Untermenue_Projekt_SpeichernUnter, Me.ToolStripMenuItem3, Me.Untermenue_Projekt_Beenden})
+        Me.ProjektToolStripMenuItem.Name = "ProjektToolStripMenuItem"
+        Me.ProjektToolStripMenuItem.Size = New System.Drawing.Size(56, 20)
+        Me.ProjektToolStripMenuItem.Text = "&Projekt"
+        '
+        'Untermenue_Projekt_Neu
+        '
+        Me.Untermenue_Projekt_Neu.Name = "Untermenue_Projekt_Neu"
+        Me.Untermenue_Projekt_Neu.ShortcutKeys = CType((System.Windows.Forms.Keys.Control Or System.Windows.Forms.Keys.N), System.Windows.Forms.Keys)
+        Me.Untermenue_Projekt_Neu.Size = New System.Drawing.Size(192, 22)
+        Me.Untermenue_Projekt_Neu.Text = "&Neues Projekt"
+        '
+        'Untermenue_Projekt_Laden
+        '
+        Me.Untermenue_Projekt_Laden.Name = "Untermenue_Projekt_Laden"
+        Me.Untermenue_Projekt_Laden.ShortcutKeys = CType((System.Windows.Forms.Keys.Control Or System.Windows.Forms.Keys.L), System.Windows.Forms.Keys)
+        Me.Untermenue_Projekt_Laden.Size = New System.Drawing.Size(192, 22)
+        Me.Untermenue_Projekt_Laden.Text = "Projekt &laden"
+        '
+        'TSMI_ExcelProjektLaden
+        '
+        Me.TSMI_ExcelProjektLaden.Enabled = False
+        Me.TSMI_ExcelProjektLaden.Name = "TSMI_ExcelProjektLaden"
+        Me.TSMI_ExcelProjektLaden.Size = New System.Drawing.Size(192, 22)
+        Me.TSMI_ExcelProjektLaden.Text = "E&xcel-Projekt laden"
+        '
+        'ToolStripMenuItem1
+        '
+        Me.ToolStripMenuItem1.Name = "ToolStripMenuItem1"
+        Me.ToolStripMenuItem1.Size = New System.Drawing.Size(189, 6)
+        '
+        'Untermenue_Projekt_Entfernen
+        '
+        Me.Untermenue_Projekt_Entfernen.Name = "Untermenue_Projekt_Entfernen"
+        Me.Untermenue_Projekt_Entfernen.Size = New System.Drawing.Size(192, 22)
+        Me.Untermenue_Projekt_Entfernen.Text = "Projekt ent&fernen"
+        '
+        'Untermenue_Projekt_Schliessen
+        '
+        Me.Untermenue_Projekt_Schliessen.Name = "Untermenue_Projekt_Schliessen"
+        Me.Untermenue_Projekt_Schliessen.Size = New System.Drawing.Size(192, 22)
+        Me.Untermenue_Projekt_Schliessen.Text = "Projekt &schließen"
+        '
+        'ToolStripMenuItem2
+        '
+        Me.ToolStripMenuItem2.Name = "ToolStripMenuItem2"
+        Me.ToolStripMenuItem2.Size = New System.Drawing.Size(189, 6)
+        '
+        'Untermenue_Projekt_Speichern
+        '
+        Me.Untermenue_Projekt_Speichern.Name = "Untermenue_Projekt_Speichern"
+        Me.Untermenue_Projekt_Speichern.ShortcutKeys = CType((System.Windows.Forms.Keys.Control Or System.Windows.Forms.Keys.S), System.Windows.Forms.Keys)
+        Me.Untermenue_Projekt_Speichern.Size = New System.Drawing.Size(192, 22)
+        Me.Untermenue_Projekt_Speichern.Text = "Speic&hern"
+        '
+        'Untermenue_Projekt_SpeichernUnter
+        '
+        Me.Untermenue_Projekt_SpeichernUnter.Name = "Untermenue_Projekt_SpeichernUnter"
+        Me.Untermenue_Projekt_SpeichernUnter.Size = New System.Drawing.Size(192, 22)
+        Me.Untermenue_Projekt_SpeichernUnter.Text = "Speichern &unter"
+        '
+        'ToolStripMenuItem3
+        '
+        Me.ToolStripMenuItem3.Name = "ToolStripMenuItem3"
+        Me.ToolStripMenuItem3.Size = New System.Drawing.Size(189, 6)
+        '
+        'Untermenue_Projekt_Beenden
+        '
+        Me.Untermenue_Projekt_Beenden.Name = "Untermenue_Projekt_Beenden"
+        Me.Untermenue_Projekt_Beenden.Size = New System.Drawing.Size(192, 22)
+        Me.Untermenue_Projekt_Beenden.Text = "&Beenden"
+        '
+        'TSMI_Bearbeiten
+        '
+        Me.TSMI_Bearbeiten.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.GrundrissHinzufügenToolStripMenuItem, Me.TSMI_Aussteller, Me.ToolStripMenuItem6, Me.TSMI_EingabeLeeren})
+        Me.TSMI_Bearbeiten.Name = "TSMI_Bearbeiten"
+        Me.TSMI_Bearbeiten.Size = New System.Drawing.Size(75, 20)
+        Me.TSMI_Bearbeiten.Text = "&Bearbeiten"
+        '
+        'GrundrissHinzufügenToolStripMenuItem
+        '
+        Me.GrundrissHinzufügenToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.TSMI_Grundriss_Hinzufuegen, Me.ToolStripMenuItem5, Me.TSMI_Grundriss_Drehen, Me.TSMI_Grundriss_Entfernen})
+        Me.GrundrissHinzufügenToolStripMenuItem.Name = "GrundrissHinzufügenToolStripMenuItem"
+        Me.GrundrissHinzufügenToolStripMenuItem.Size = New System.Drawing.Size(151, 22)
+        Me.GrundrissHinzufügenToolStripMenuItem.Text = "&Grundriss"
+        '
+        'TSMI_Grundriss_Hinzufuegen
+        '
+        Me.TSMI_Grundriss_Hinzufuegen.Name = "TSMI_Grundriss_Hinzufuegen"
+        Me.TSMI_Grundriss_Hinzufuegen.Size = New System.Drawing.Size(136, 22)
+        Me.TSMI_Grundriss_Hinzufuegen.Text = "&Hinzufügen"
+        '
+        'ToolStripMenuItem5
+        '
+        Me.ToolStripMenuItem5.Name = "ToolStripMenuItem5"
+        Me.ToolStripMenuItem5.Size = New System.Drawing.Size(133, 6)
+        '
+        'TSMI_Grundriss_Drehen
+        '
+        Me.TSMI_Grundriss_Drehen.Name = "TSMI_Grundriss_Drehen"
+        Me.TSMI_Grundriss_Drehen.Size = New System.Drawing.Size(136, 22)
+        Me.TSMI_Grundriss_Drehen.Text = "&Drehen"
+        '
+        'TSMI_Grundriss_Entfernen
+        '
+        Me.TSMI_Grundriss_Entfernen.Name = "TSMI_Grundriss_Entfernen"
+        Me.TSMI_Grundriss_Entfernen.Size = New System.Drawing.Size(136, 22)
+        Me.TSMI_Grundriss_Entfernen.Text = "&Entfernen"
+        '
+        'TSMI_Aussteller
+        '
+        Me.TSMI_Aussteller.Name = "TSMI_Aussteller"
+        Me.TSMI_Aussteller.Size = New System.Drawing.Size(151, 22)
+        Me.TSMI_Aussteller.Text = "&Aussteller"
+        '
+        'ToolStripMenuItem6
+        '
+        Me.ToolStripMenuItem6.Name = "ToolStripMenuItem6"
+        Me.ToolStripMenuItem6.Size = New System.Drawing.Size(148, 6)
+        '
+        'TSMI_EingabeLeeren
+        '
+        Me.TSMI_EingabeLeeren.Name = "TSMI_EingabeLeeren"
+        Me.TSMI_EingabeLeeren.Size = New System.Drawing.Size(151, 22)
+        Me.TSMI_EingabeLeeren.Text = "Eingabe &leeren"
+        '
+        'TSMI_Drucken
+        '
+        Me.TSMI_Drucken.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.TSMI_SeiteEinrichten, Me.TSMI_Druckvorschau, Me.TSMI_SchallschutzausweisDrucken})
+        Me.TSMI_Drucken.Name = "TSMI_Drucken"
+        Me.TSMI_Drucken.Size = New System.Drawing.Size(63, 20)
+        Me.TSMI_Drucken.Text = "&Drucken"
+        '
+        'TSMI_SeiteEinrichten
+        '
+        Me.TSMI_SeiteEinrichten.Name = "TSMI_SeiteEinrichten"
+        Me.TSMI_SeiteEinrichten.Size = New System.Drawing.Size(226, 22)
+        Me.TSMI_SeiteEinrichten.Text = "Seite einrichten"
+        '
+        'TSMI_Druckvorschau
+        '
+        Me.TSMI_Druckvorschau.Name = "TSMI_Druckvorschau"
+        Me.TSMI_Druckvorschau.Size = New System.Drawing.Size(226, 22)
+        Me.TSMI_Druckvorschau.Text = "Druckvorschau"
+        '
+        'TSMI_SchallschutzausweisDrucken
+        '
+        Me.TSMI_SchallschutzausweisDrucken.Name = "TSMI_SchallschutzausweisDrucken"
+        Me.TSMI_SchallschutzausweisDrucken.Size = New System.Drawing.Size(226, 22)
+        Me.TSMI_SchallschutzausweisDrucken.Text = "Schallschutzausweis drucken"
+        '
+        'ToolStripMenuItem4
+        '
+        Me.ToolStripMenuItem4.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.TSMI_DirekteHilfe, Me.TSMI_DEGA, Me.ToolStripMenuItem8, Me.TSMI_Handbuch})
+        Me.ToolStripMenuItem4.Name = "ToolStripMenuItem4"
+        Me.ToolStripMenuItem4.Size = New System.Drawing.Size(44, 20)
+        Me.ToolStripMenuItem4.Text = "&Hilfe"
+        '
+        'TSMI_DirekteHilfe
+        '
+        Me.TSMI_DirekteHilfe.CheckOnClick = True
+        Me.TSMI_DirekteHilfe.Name = "TSMI_DirekteHilfe"
+        Me.TSMI_DirekteHilfe.Size = New System.Drawing.Size(195, 22)
+        Me.TSMI_DirekteHilfe.Text = "direkte &Hilfe"
+        '
+        'TSMI_DEGA
+        '
+        Me.TSMI_DEGA.Name = "TSMI_DEGA"
+        Me.TSMI_DEGA.Size = New System.Drawing.Size(195, 22)
+        Me.TSMI_DEGA.Text = "&DEGA-Empfehlung 103"
+        '
+        'ToolStripMenuItem8
+        '
+        Me.ToolStripMenuItem8.Name = "ToolStripMenuItem8"
+        Me.ToolStripMenuItem8.Size = New System.Drawing.Size(192, 6)
+        '
+        'TSMI_Handbuch
+        '
+        Me.TSMI_Handbuch.Name = "TSMI_Handbuch"
+        Me.TSMI_Handbuch.Size = New System.Drawing.Size(195, 22)
+        Me.TSMI_Handbuch.Text = "Hand&buch"
+        '
+        'ToolStripMenuItem7
+        '
+        Me.ToolStripMenuItem7.Name = "ToolStripMenuItem7"
+        Me.ToolStripMenuItem7.Size = New System.Drawing.Size(12, 20)
+        '
+        'ToolStrip1
+        '
+        Me.ToolStrip1.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.TSB_Neu, Me.TSB_Drucken, Me.TSB_Oeffnen, Me.TSB_Speichern, Me.TSB_Eingabe_leeren, Me.TSB_Hilfe, Me.ToolStripSeparator1, Me.ToolStripLabel1, Me.TSB_DEGA})
+        Me.ToolStrip1.Location = New System.Drawing.Point(0, 24)
+        Me.ToolStrip1.Name = "ToolStrip1"
+        Me.ToolStrip1.Size = New System.Drawing.Size(1242, 25)
+        Me.ToolStrip1.TabIndex = 4
+        Me.ToolStrip1.Text = "ToolStrip1"
+        '
+        'TSB_Neu
+        '
+        Me.TSB_Neu.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image
+        Me.TSB_Neu.Image = CType(resources.GetObject("TSB_Neu.Image"), System.Drawing.Image)
+        Me.TSB_Neu.ImageTransparentColor = System.Drawing.Color.Magenta
+        Me.TSB_Neu.Name = "TSB_Neu"
+        Me.TSB_Neu.Size = New System.Drawing.Size(23, 22)
+        Me.TSB_Neu.Text = "ToolStripButton1"
+        Me.TSB_Neu.ToolTipText = "neues Projekt"
+        '
+        'TSB_Drucken
+        '
+        Me.TSB_Drucken.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image
+        Me.TSB_Drucken.Image = CType(resources.GetObject("TSB_Drucken.Image"), System.Drawing.Image)
+        Me.TSB_Drucken.ImageTransparentColor = System.Drawing.Color.Magenta
+        Me.TSB_Drucken.Name = "TSB_Drucken"
+        Me.TSB_Drucken.Size = New System.Drawing.Size(23, 22)
+        Me.TSB_Drucken.Text = "ToolStripButton2"
+        Me.TSB_Drucken.ToolTipText = "Drucken"
+        '
+        'TSB_Oeffnen
+        '
+        Me.TSB_Oeffnen.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image
+        Me.TSB_Oeffnen.Image = CType(resources.GetObject("TSB_Oeffnen.Image"), System.Drawing.Image)
+        Me.TSB_Oeffnen.ImageTransparentColor = System.Drawing.Color.Magenta
+        Me.TSB_Oeffnen.Name = "TSB_Oeffnen"
+        Me.TSB_Oeffnen.Size = New System.Drawing.Size(23, 22)
+        Me.TSB_Oeffnen.Text = "ToolStripButton3"
+        Me.TSB_Oeffnen.ToolTipText = "Projekt laden"
+        '
+        'TSB_Speichern
+        '
+        Me.TSB_Speichern.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image
+        Me.TSB_Speichern.Image = CType(resources.GetObject("TSB_Speichern.Image"), System.Drawing.Image)
+        Me.TSB_Speichern.ImageTransparentColor = System.Drawing.Color.Magenta
+        Me.TSB_Speichern.Name = "TSB_Speichern"
+        Me.TSB_Speichern.Size = New System.Drawing.Size(23, 22)
+        Me.TSB_Speichern.Text = "ToolStripButton4"
+        Me.TSB_Speichern.ToolTipText = "Projekt speichern"
+        '
+        'TSB_Eingabe_leeren
+        '
+        Me.TSB_Eingabe_leeren.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image
+        Me.TSB_Eingabe_leeren.Image = CType(resources.GetObject("TSB_Eingabe_leeren.Image"), System.Drawing.Image)
+        Me.TSB_Eingabe_leeren.ImageTransparentColor = System.Drawing.Color.Magenta
+        Me.TSB_Eingabe_leeren.Name = "TSB_Eingabe_leeren"
+        Me.TSB_Eingabe_leeren.Size = New System.Drawing.Size(23, 22)
+        Me.TSB_Eingabe_leeren.ToolTipText = "Eingabe leeren"
+        '
+        'TSB_Hilfe
+        '
+        Me.TSB_Hilfe.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image
+        Me.TSB_Hilfe.Image = CType(resources.GetObject("TSB_Hilfe.Image"), System.Drawing.Image)
+        Me.TSB_Hilfe.ImageTransparentColor = System.Drawing.Color.Magenta
+        Me.TSB_Hilfe.Name = "TSB_Hilfe"
+        Me.TSB_Hilfe.Size = New System.Drawing.Size(23, 22)
+        Me.TSB_Hilfe.Text = "ToolStripButton5"
+        Me.TSB_Hilfe.ToolTipText = "Direkthilfe"
+        '
+        'ToolStripSeparator1
+        '
+        Me.ToolStripSeparator1.Name = "ToolStripSeparator1"
+        Me.ToolStripSeparator1.Size = New System.Drawing.Size(6, 25)
+        '
+        'ToolStripLabel1
+        '
+        Me.ToolStripLabel1.Name = "ToolStripLabel1"
+        Me.ToolStripLabel1.Size = New System.Drawing.Size(128, 22)
+        Me.ToolStripLabel1.Text = "DEGA-Empfehlung 103"
+        '
+        'TSB_DEGA
+        '
+        Me.TSB_DEGA.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image
+        Me.TSB_DEGA.Image = CType(resources.GetObject("TSB_DEGA.Image"), System.Drawing.Image)
+        Me.TSB_DEGA.ImageTransparentColor = System.Drawing.Color.Magenta
+        Me.TSB_DEGA.Name = "TSB_DEGA"
+        Me.TSB_DEGA.Size = New System.Drawing.Size(23, 22)
+        Me.TSB_DEGA.Text = "ToolStripButton1"
+        Me.TSB_DEGA.ToolTipText = "DEGA-Empfehlung 103"
+        '
+        'TabControl1
+        '
+        Me.TabControl1.Controls.Add(Me.TabPage1)
+        Me.TabControl1.Controls.Add(Me.TabPage2)
+        Me.TabControl1.Controls.Add(Me.TabPage3)
+        Me.TabControl1.Controls.Add(Me.TabPage4)
+        Me.TabControl1.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.TabControl1.Location = New System.Drawing.Point(0, 136)
+        Me.TabControl1.Name = "TabControl1"
+        Me.TabControl1.SelectedIndex = 0
+        Me.TabControl1.Size = New System.Drawing.Size(1242, 605)
+        Me.TabControl1.TabIndex = 6
+        '
+        'TabPage1
+        '
+        Me.TabPage1.AutoScroll = True
+        Me.TabPage1.AutoScrollMargin = New System.Drawing.Size(1204, 1023)
+        Me.TabPage1.Controls.Add(Me.Panel33)
+        Me.TabPage1.Location = New System.Drawing.Point(4, 22)
+        Me.TabPage1.Name = "TabPage1"
+        Me.TabPage1.Padding = New System.Windows.Forms.Padding(3)
+        Me.TabPage1.Size = New System.Drawing.Size(1234, 579)
+        Me.TabPage1.TabIndex = 0
+        Me.TabPage1.Text = "Eingabe"
+        Me.TabPage1.UseVisualStyleBackColor = True
+        '
+        'Panel33
+        '
+        Me.Panel33.AutoScroll = True
+        Me.Panel33.Controls.Add(Me.Panel2)
+        Me.Panel33.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.Panel33.Location = New System.Drawing.Point(3, 3)
+        Me.Panel33.Name = "Panel33"
+        Me.Panel33.Size = New System.Drawing.Size(1228, 573)
+        Me.Panel33.TabIndex = 3
+        '
+        'TabPage2
+        '
+        Me.TabPage2.AutoScroll = True
+        Me.TabPage2.Controls.Add(Me.Panel_Deckblatt)
+        Me.TabPage2.Location = New System.Drawing.Point(4, 22)
+        Me.TabPage2.Name = "TabPage2"
+        Me.TabPage2.Padding = New System.Windows.Forms.Padding(3)
+        Me.TabPage2.Size = New System.Drawing.Size(1234, 579)
+        Me.TabPage2.TabIndex = 1
+        Me.TabPage2.Text = "Deckblatt"
+        Me.TabPage2.UseVisualStyleBackColor = True
+        '
         'Panel_Deckblatt
         '
         Me.Panel_Deckblatt.AutoScroll = True
@@ -7623,6 +7553,17 @@ Partial Class Form_Main
         Me.Label_Geb_Adresse.Size = New System.Drawing.Size(449, 47)
         Me.Label_Geb_Adresse.TabIndex = 128
         Me.Label_Geb_Adresse.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        '
+        'TabPage3
+        '
+        Me.TabPage3.AutoScroll = True
+        Me.TabPage3.Controls.Add(Me.Panel_dSSA)
+        Me.TabPage3.Location = New System.Drawing.Point(4, 22)
+        Me.TabPage3.Name = "TabPage3"
+        Me.TabPage3.Size = New System.Drawing.Size(1234, 579)
+        Me.TabPage3.TabIndex = 2
+        Me.TabPage3.Text = "Detaillierter Schallschutzausweis"
+        Me.TabPage3.UseVisualStyleBackColor = True
         '
         'Panel_dSSA
         '
@@ -8023,7 +7964,7 @@ Partial Class Form_Main
         Me.Label_d_Datum.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label_d_Datum.Location = New System.Drawing.Point(104, 1698)
         Me.Label_d_Datum.Name = "Label_d_Datum"
-        Me.Label_d_Datum.Size = New System.Drawing.Size(52, 16)
+        Me.Label_d_Datum.Size = New System.Drawing.Size(51, 16)
         Me.Label_d_Datum.TabIndex = 140
         Me.Label_d_Datum.Text = "           "
         Me.Label_d_Datum.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
@@ -9320,7 +9261,7 @@ Partial Class Form_Main
         Me.Label_e_gueltigBis.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label_e_gueltigBis.Location = New System.Drawing.Point(686, 1591)
         Me.Label_e_gueltigBis.Name = "Label_e_gueltigBis"
-        Me.Label_e_gueltigBis.Size = New System.Drawing.Size(64, 16)
+        Me.Label_e_gueltigBis.Size = New System.Drawing.Size(63, 16)
         Me.Label_e_gueltigBis.TabIndex = 171
         Me.Label_e_gueltigBis.Text = "              "
         '
@@ -9331,7 +9272,7 @@ Partial Class Form_Main
         Me.Label_e_Datum.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label_e_Datum.Location = New System.Drawing.Point(134, 1591)
         Me.Label_e_Datum.Name = "Label_e_Datum"
-        Me.Label_e_Datum.Size = New System.Drawing.Size(64, 16)
+        Me.Label_e_Datum.Size = New System.Drawing.Size(63, 16)
         Me.Label_e_Datum.TabIndex = 170
         Me.Label_e_Datum.Text = "              "
         '
@@ -9663,74 +9604,133 @@ Partial Class Form_Main
         Me.Label_Antragsteller_e_Name.TabIndex = 136
         Me.Label_Antragsteller_e_Name.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
         '
-        'TSB_Neu
+        'OFD_XLS
         '
-        Me.TSB_Neu.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image
-        Me.TSB_Neu.Image = CType(resources.GetObject("TSB_Neu.Image"), System.Drawing.Image)
-        Me.TSB_Neu.ImageTransparentColor = System.Drawing.Color.Magenta
-        Me.TSB_Neu.Name = "TSB_Neu"
-        Me.TSB_Neu.Size = New System.Drawing.Size(23, 22)
-        Me.TSB_Neu.Text = "ToolStripButton1"
-        Me.TSB_Neu.ToolTipText = "neues Projekt"
+        Me.OFD_XLS.Filter = "Excel(.xls)|*.xls"
+        Me.OFD_XLS.Title = "vorhandenes Projekt öffnen"
         '
-        'TSB_Drucken
+        'Panel_Status
         '
-        Me.TSB_Drucken.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image
-        Me.TSB_Drucken.Image = CType(resources.GetObject("TSB_Drucken.Image"), System.Drawing.Image)
-        Me.TSB_Drucken.ImageTransparentColor = System.Drawing.Color.Magenta
-        Me.TSB_Drucken.Name = "TSB_Drucken"
-        Me.TSB_Drucken.Size = New System.Drawing.Size(23, 22)
-        Me.TSB_Drucken.Text = "ToolStripButton2"
-        Me.TSB_Drucken.ToolTipText = "Drucken"
+        Me.Panel_Status.Controls.Add(Me.TableLayoutPanel1)
+        Me.Panel_Status.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Panel_Status.Location = New System.Drawing.Point(0, 49)
+        Me.Panel_Status.Name = "Panel_Status"
+        Me.Panel_Status.Size = New System.Drawing.Size(1242, 87)
+        Me.Panel_Status.TabIndex = 7
         '
-        'TSB_Oeffnen
+        'TableLayoutPanel1
         '
-        Me.TSB_Oeffnen.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image
-        Me.TSB_Oeffnen.Image = CType(resources.GetObject("TSB_Oeffnen.Image"), System.Drawing.Image)
-        Me.TSB_Oeffnen.ImageTransparentColor = System.Drawing.Color.Magenta
-        Me.TSB_Oeffnen.Name = "TSB_Oeffnen"
-        Me.TSB_Oeffnen.Size = New System.Drawing.Size(23, 22)
-        Me.TSB_Oeffnen.Text = "ToolStripButton3"
-        Me.TSB_Oeffnen.ToolTipText = "Projekt laden"
+        Me.TableLayoutPanel1.BackColor = System.Drawing.Color.White
+        Me.TableLayoutPanel1.ColumnCount = 3
+        Me.TableLayoutPanel1.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 18.02575!))
+        Me.TableLayoutPanel1.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 16.82403!))
+        Me.TableLayoutPanel1.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 65.15022!))
+        Me.TableLayoutPanel1.Controls.Add(Me.Label27, 1, 1)
+        Me.TableLayoutPanel1.Controls.Add(Me.Label23, 0, 0)
+        Me.TableLayoutPanel1.Controls.Add(Me.Label22, 0, 1)
+        Me.TableLayoutPanel1.Controls.Add(Me.Label_Status_SA_Klasse, 0, 2)
+        Me.TableLayoutPanel1.Controls.Add(Me.Label28, 2, 2)
+        Me.TableLayoutPanel1.Controls.Add(Me.Label_Status_Klasse, 1, 2)
+        Me.TableLayoutPanel1.Controls.Add(Me.Label_Status_BSS_Klasse, 2, 3)
+        Me.TableLayoutPanel1.Dock = System.Windows.Forms.DockStyle.Left
+        Me.TableLayoutPanel1.Location = New System.Drawing.Point(0, 0)
+        Me.TableLayoutPanel1.Name = "TableLayoutPanel1"
+        Me.TableLayoutPanel1.RowCount = 4
+        Me.TableLayoutPanel1.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 31.0!))
+        Me.TableLayoutPanel1.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 23.0!))
+        Me.TableLayoutPanel1.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 23.0!))
+        Me.TableLayoutPanel1.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 23.0!))
+        Me.TableLayoutPanel1.Size = New System.Drawing.Size(1166, 87)
+        Me.TableLayoutPanel1.TabIndex = 0
         '
-        'TSB_Speichern
+        'Label27
         '
-        Me.TSB_Speichern.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image
-        Me.TSB_Speichern.Image = CType(resources.GetObject("TSB_Speichern.Image"), System.Drawing.Image)
-        Me.TSB_Speichern.ImageTransparentColor = System.Drawing.Color.Magenta
-        Me.TSB_Speichern.Name = "TSB_Speichern"
-        Me.TSB_Speichern.Size = New System.Drawing.Size(23, 22)
-        Me.TSB_Speichern.Text = "ToolStripButton4"
-        Me.TSB_Speichern.ToolTipText = "Projekt speichern"
+        Me.Label27.Anchor = CType((System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.Label27.AutoSize = True
+        Me.Label27.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer), CType(CType(192, Byte), Integer))
+        Me.Label27.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.TableLayoutPanel1.SetColumnSpan(Me.Label27, 2)
+        Me.Label27.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label27.Location = New System.Drawing.Point(213, 27)
+        Me.Label27.Name = "Label27"
+        Me.Label27.Size = New System.Drawing.Size(950, 18)
+        Me.Label27.TabIndex = 4
+        Me.Label27.Text = "Baulicher Schallschutz"
+        Me.Label27.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
         '
-        'TSB_Eingabe_leeren
+        'Label23
         '
-        Me.TSB_Eingabe_leeren.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image
-        Me.TSB_Eingabe_leeren.Image = CType(resources.GetObject("TSB_Eingabe_leeren.Image"), System.Drawing.Image)
-        Me.TSB_Eingabe_leeren.ImageTransparentColor = System.Drawing.Color.Magenta
-        Me.TSB_Eingabe_leeren.Name = "TSB_Eingabe_leeren"
-        Me.TSB_Eingabe_leeren.Size = New System.Drawing.Size(23, 22)
-        Me.TSB_Eingabe_leeren.ToolTipText = "Eingabe leeren"
+        Me.Label23.Anchor = CType((System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.Label23.AutoSize = True
+        Me.Label23.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.TableLayoutPanel1.SetColumnSpan(Me.Label23, 3)
+        Me.Label23.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label23.Location = New System.Drawing.Point(3, 2)
+        Me.Label23.Name = "Label23"
+        Me.Label23.Size = New System.Drawing.Size(1160, 22)
+        Me.Label23.TabIndex = 1
+        Me.Label23.Text = "Gesamtbewertung"
+        Me.Label23.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
         '
-        'TSB_Hilfe
+        'Label22
         '
-        Me.TSB_Hilfe.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image
-        Me.TSB_Hilfe.Image = CType(resources.GetObject("TSB_Hilfe.Image"), System.Drawing.Image)
-        Me.TSB_Hilfe.ImageTransparentColor = System.Drawing.Color.Magenta
-        Me.TSB_Hilfe.Name = "TSB_Hilfe"
-        Me.TSB_Hilfe.Size = New System.Drawing.Size(23, 22)
-        Me.TSB_Hilfe.Text = "ToolStripButton5"
-        Me.TSB_Hilfe.ToolTipText = "Direkthilfe"
+        Me.Label22.Anchor = CType((System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.Label22.AutoSize = True
+        Me.Label22.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer), CType(CType(192, Byte), Integer))
+        Me.Label22.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.Label22.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label22.Location = New System.Drawing.Point(3, 27)
+        Me.Label22.Name = "Label22"
+        Me.Label22.Size = New System.Drawing.Size(204, 18)
+        Me.Label22.TabIndex = 8
+        Me.Label22.Text = "Standort und Außenlärm"
+        Me.Label22.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
         '
-        'TSB_DEGA
+        'Label_Status_SA_Klasse
         '
-        Me.TSB_DEGA.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image
-        Me.TSB_DEGA.Image = CType(resources.GetObject("TSB_DEGA.Image"), System.Drawing.Image)
-        Me.TSB_DEGA.ImageTransparentColor = System.Drawing.Color.Magenta
-        Me.TSB_DEGA.Name = "TSB_DEGA"
-        Me.TSB_DEGA.Size = New System.Drawing.Size(23, 22)
-        Me.TSB_DEGA.Text = "ToolStripButton1"
-        Me.TSB_DEGA.ToolTipText = "DEGA-Empfehlung 103"
+        Me.Label_Status_SA_Klasse.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.Label_Status_SA_Klasse.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.Label_Status_SA_Klasse.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label_Status_SA_Klasse.Location = New System.Drawing.Point(3, 46)
+        Me.Label_Status_SA_Klasse.Name = "Label_Status_SA_Klasse"
+        Me.TableLayoutPanel1.SetRowSpan(Me.Label_Status_SA_Klasse, 2)
+        Me.Label_Status_SA_Klasse.Size = New System.Drawing.Size(204, 41)
+        Me.Label_Status_SA_Klasse.TabIndex = 9
+        Me.Label_Status_SA_Klasse.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
+        '
+        'Label28
+        '
+        Me.Label28.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.Label28.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.Label28.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label28.Location = New System.Drawing.Point(409, 46)
+        Me.Label28.Name = "Label28"
+        Me.Label28.Size = New System.Drawing.Size(754, 20)
+        Me.Label28.TabIndex = 5
+        Me.Label28.Text = "zum Erreichen der nächsten Klasse erforderlich"
+        '
+        'Label_Status_Klasse
+        '
+        Me.Label_Status_Klasse.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.Label_Status_Klasse.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.Label_Status_Klasse.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label_Status_Klasse.Location = New System.Drawing.Point(213, 46)
+        Me.Label_Status_Klasse.Name = "Label_Status_Klasse"
+        Me.TableLayoutPanel1.SetRowSpan(Me.Label_Status_Klasse, 2)
+        Me.Label_Status_Klasse.Size = New System.Drawing.Size(190, 41)
+        Me.Label_Status_Klasse.TabIndex = 6
+        Me.Label_Status_Klasse.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
+        '
+        'Label_Status_BSS_Klasse
+        '
+        Me.Label_Status_BSS_Klasse.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.Label_Status_BSS_Klasse.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.Label_Status_BSS_Klasse.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label_Status_BSS_Klasse.Location = New System.Drawing.Point(409, 66)
+        Me.Label_Status_BSS_Klasse.Name = "Label_Status_BSS_Klasse"
+        Me.Label_Status_BSS_Klasse.Size = New System.Drawing.Size(754, 21)
+        Me.Label_Status_BSS_Klasse.TabIndex = 7
+        Me.Label_Status_BSS_Klasse.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
         '
         'Form_Main
         '
@@ -9747,39 +9747,6 @@ Partial Class Form_Main
         Me.Text = "Schallschutzausweis"
         Me.Panel2.ResumeLayout(False)
         Me.Panel_SSA_3_b.ResumeLayout(False)
-        Me.Panel_SSA_Koerper_Pegel_b.ResumeLayout(False)
-        Me.Panel_SSA_Nutzer_Pegel_b.ResumeLayout(False)
-        Me.Panel_SSA_NutzerKoerper_b.ResumeLayout(False)
-        Me.Panel_SSA_2_b.ResumeLayout(False)
-        Me.Panel_SSA_Tuere_Untersuchung_b.ResumeLayout(False)
-        Me.Panel_SSA_Tueren_b.ResumeLayout(False)
-        Me.Panel_SSA_TS_BLLT_Prognose_b.ResumeLayout(False)
-        Me.Panel_SSA_TS_BLLT_Messung_b.ResumeLayout(False)
-        Me.Panel_SSA_TS_BLLT_b.ResumeLayout(False)
-        Me.Panel_SSA_TS_TPHf_Prognose_b.ResumeLayout(False)
-        Me.Panel_SSA_TS_TPHf_Messung_b.ResumeLayout(False)
-        Me.Panel_SSA_TS_TPHf_b.ResumeLayout(False)
-        Me.Panel_SSA_TS_D_Prognose_b.ResumeLayout(False)
-        Me.Panel_SSA_TS_D_Messung_b.ResumeLayout(False)
-        Me.Panel_SSA_TS_D_b.ResumeLayout(False)
-        Me.Panel_SSA_LS_D_Prognose_b.ResumeLayout(False)
-        Me.Panel_SSA_LS_D_Messung_b.ResumeLayout(False)
-        Me.Panel_SSA_LS_D_b.ResumeLayout(False)
-        Me.Panel_SSA_LS_W_Prognose_b.ResumeLayout(False)
-        Me.Panel_SSA_LS_W_Messung_b.ResumeLayout(False)
-        Me.Panel_SSA_1_b.ResumeLayout(False)
-        Me.MenuStrip1.ResumeLayout(False)
-        Me.MenuStrip1.PerformLayout
-        Me.ToolStrip1.ResumeLayout(False)
-        Me.ToolStrip1.PerformLayout
-        Me.TabControl1.ResumeLayout(False)
-        Me.TabPage1.ResumeLayout(False)
-        Me.Panel33.ResumeLayout(False)
-        Me.TabPage2.ResumeLayout(False)
-        Me.TabPage3.ResumeLayout(False)
-        Me.Panel_Status.ResumeLayout(False)
-        Me.TableLayoutPanel1.ResumeLayout(False)
-        Me.TableLayoutPanel1.PerformLayout
         Me.Panel_SSA_3.ResumeLayout(False)
         Me.Panel6.ResumeLayout(False)
         Me.Panel1.ResumeLayout(False)
@@ -9790,10 +9757,14 @@ Partial Class Form_Main
         Me.Panel15.ResumeLayout(False)
         Me.Panel14.ResumeLayout(False)
         Me.Panel13.ResumeLayout(False)
+        Me.Panel_SSA_Koerper_Pegel_b.ResumeLayout(False)
         Me.Panel_SSA_Koerper_Pegel.ResumeLayout(False)
+        Me.Panel_SSA_Nutzer_Pegel_b.ResumeLayout(False)
         Me.Panel_SSA_Nutzer_Pegel.ResumeLayout(False)
+        Me.Panel_SSA_NutzerKoerper_b.ResumeLayout(False)
         Me.Panel_SSA_NutzerKoerper_ProgMes.ResumeLayout(False)
         Me.Panel12.ResumeLayout(False)
+        Me.Panel_SSA_2_b.ResumeLayout(False)
         Me.Panel_SSA_2.ResumeLayout(False)
         Me.Panel24.ResumeLayout(False)
         Me.Panel23.ResumeLayout(False)
@@ -9802,10 +9773,13 @@ Partial Class Form_Main
         Me.Panel11.ResumeLayout(False)
         Me.Panel10.ResumeLayout(False)
         Me.Panel9.ResumeLayout(False)
+        Me.Panel_SSA_Tuere_Untersuchung_b.ResumeLayout(False)
         Me.Panel_SSA_Tuere_Untersuchung.ResumeLayout(False)
         CType(Me.NUD_Tuer_R, System.ComponentModel.ISupportInitialize).EndInit
+        Me.Panel_SSA_Tueren_b.ResumeLayout(False)
         Me.Panel_SSA_Tueren.ResumeLayout(False)
         Me.Panel21.ResumeLayout(False)
+        Me.Panel_SSA_TS_BLLT_Prognose_b.ResumeLayout(False)
         Me.Panel_SSA_TS_BLT_Prognose.ResumeLayout(False)
         Me.Panel36.ResumeLayout(False)
         Me.Panel35.ResumeLayout(False)
@@ -9816,6 +9790,7 @@ Partial Class Form_Main
         CType(Me.NUD_TS_BLLT_Prog_Lo_L, System.ComponentModel.ISupportInitialize).EndInit
         CType(Me.NUD_TS_BLLT_Prog_Ba_C, System.ComponentModel.ISupportInitialize).EndInit
         CType(Me.NUD_TS_BLLT_Prog_Ba_L, System.ComponentModel.ISupportInitialize).EndInit
+        Me.Panel_SSA_TS_BLLT_Messung_b.ResumeLayout(False)
         Me.Panel_SSA_TS_BLLT_Messung.ResumeLayout(False)
         Me.Panel_TS_BLLT_M_6.ResumeLayout(False)
         Me.Panel_TS_BLLT_BT_6.ResumeLayout(False)
@@ -9842,8 +9817,10 @@ Partial Class Form_Main
         CType(Me.NUD_TS_BLLT_Mes_C_1, System.ComponentModel.ISupportInitialize).EndInit
         CType(Me.NUD_TS_BLLT_Mes_L_1, System.ComponentModel.ISupportInitialize).EndInit
         Me.Panel_TS_BLLT_M.ResumeLayout(False)
+        Me.Panel_SSA_TS_BLLT_b.ResumeLayout(False)
         Me.Panel_SSA_TS_BLLT.ResumeLayout(False)
         Me.Panel20.ResumeLayout(False)
+        Me.Panel_SSA_TS_TPHf_Prognose_b.ResumeLayout(False)
         Me.Panel_SSA_TS_TPLH_Prognose.ResumeLayout(False)
         Me.Panel31.ResumeLayout(False)
         Me.Panel30.ResumeLayout(False)
@@ -9857,6 +9834,7 @@ Partial Class Form_Main
         CType(Me.NUD_TS_TPLH_Prog_T_C, System.ComponentModel.ISupportInitialize).EndInit
         CType(Me.NUD_TS_TPLH_Prog_L_L, System.ComponentModel.ISupportInitialize).EndInit
         CType(Me.NUD_TS_TPLH_Prog_T_L, System.ComponentModel.ISupportInitialize).EndInit
+        Me.Panel_SSA_TS_TPHf_Messung_b.ResumeLayout(False)
         Me.Panel_SSA_TS_TPHf_Messung.ResumeLayout(False)
         Me.Panel_TS_TPH_M_6.ResumeLayout(False)
         Me.Panel_TS_TPH_BT_6.ResumeLayout(False)
@@ -9883,13 +9861,16 @@ Partial Class Form_Main
         CType(Me.NUD_TS_TPLH_Mes_C_1, System.ComponentModel.ISupportInitialize).EndInit
         CType(Me.NUD_TS_TPLH_Mes_L_1, System.ComponentModel.ISupportInitialize).EndInit
         Me.Panel_TS_TPH_M.ResumeLayout(False)
+        Me.Panel_SSA_TS_TPHf_b.ResumeLayout(False)
         Me.Panel_SSA_TS_TPHf.ResumeLayout(False)
         Me.Panel19.ResumeLayout(False)
+        Me.Panel_SSA_TS_D_Prognose_b.ResumeLayout(False)
         Me.Panel_SSA_TS_D_Prognose.ResumeLayout(False)
         Me.Panel38.ResumeLayout(False)
         Me.Panel37.ResumeLayout(False)
         CType(Me.NUD_TS_D_Prog_C, System.ComponentModel.ISupportInitialize).EndInit
         CType(Me.NUD_TS_D_Prog_L, System.ComponentModel.ISupportInitialize).EndInit
+        Me.Panel_SSA_TS_D_Messung_b.ResumeLayout(False)
         Me.Panel_SSA_TS_D_Messung.ResumeLayout(False)
         Me.Panel_TS_D_M_6.ResumeLayout(False)
         CType(Me.NUD_TS_D_Mes_L_6, System.ComponentModel.ISupportInitialize).EndInit
@@ -9910,11 +9891,14 @@ Partial Class Form_Main
         CType(Me.NUD_TS_D_Mes_L_1, System.ComponentModel.ISupportInitialize).EndInit
         CType(Me.NUD_TS_D_Mes_C_1, System.ComponentModel.ISupportInitialize).EndInit
         Me.Panel_TS_D_M.ResumeLayout(False)
+        Me.Panel_SSA_TS_D_b.ResumeLayout(False)
         Me.Panel_SSA_TS_D.ResumeLayout(False)
         Me.Panel18.ResumeLayout(False)
+        Me.Panel_SSA_LS_D_Prognose_b.ResumeLayout(False)
         Me.Panel_SSA_LS_D_Prognose.ResumeLayout(False)
         CType(Me.NUD_LS_D_Prog_C, System.ComponentModel.ISupportInitialize).EndInit
         CType(Me.NUD_LS_D_Prog_R, System.ComponentModel.ISupportInitialize).EndInit
+        Me.Panel_SSA_LS_D_Messung_b.ResumeLayout(False)
         Me.Panel_SSA_LS_D_Messung.ResumeLayout(False)
         Me.Panel_LS_D_M.ResumeLayout(False)
         Me.Panel_LS_D_M_5.ResumeLayout(False)
@@ -9935,11 +9919,14 @@ Partial Class Form_Main
         Me.Panel_LS_D_M_6.ResumeLayout(False)
         CType(Me.NUD_LS_D_Mes_R_6, System.ComponentModel.ISupportInitialize).EndInit
         CType(Me.NUD_LS_D_Mes_C_6, System.ComponentModel.ISupportInitialize).EndInit
+        Me.Panel_SSA_LS_D_b.ResumeLayout(False)
         Me.Panel_SSA_LS_D.ResumeLayout(False)
         Me.Panel17.ResumeLayout(False)
+        Me.Panel_SSA_LS_W_Prognose_b.ResumeLayout(False)
         Me.Panel_SSA_LS_W_Prognose.ResumeLayout(False)
         CType(Me.NUD_LS_W_Prog_C, System.ComponentModel.ISupportInitialize).EndInit
         CType(Me.NUD_LS_W_Prog_R, System.ComponentModel.ISupportInitialize).EndInit
+        Me.Panel_SSA_LS_W_Messung_b.ResumeLayout(False)
         Me.Panel_SSA_LS_W_Messung.ResumeLayout(False)
         Me.Panel_LS_W_M_6.ResumeLayout(False)
         CType(Me.NUD_LS_W_Mes_R_6, System.ComponentModel.ISupportInitialize).EndInit
@@ -9960,6 +9947,7 @@ Partial Class Form_Main
         CType(Me.NUD_LS_W_Mes_R_1, System.ComponentModel.ISupportInitialize).EndInit
         CType(Me.NUD_LS_W_Mes_C_1, System.ComponentModel.ISupportInitialize).EndInit
         Me.Panel_LS_W_M.ResumeLayout(False)
+        Me.Panel_SSA_1_b.ResumeLayout(False)
         Me.Panel_SSA_1.ResumeLayout(False)
         Me.Panel_SSA_1.PerformLayout
         CType(Me.PB_Grundriss, System.ComponentModel.ISupportInitialize).EndInit
@@ -9975,10 +9963,19 @@ Partial Class Form_Main
         Me.Panel_aF.ResumeLayout(False)
         Me.Panel_AP.ResumeLayout(False)
         Me.Panel_GC.ResumeLayout(False)
+        Me.MenuStrip1.ResumeLayout(False)
+        Me.MenuStrip1.PerformLayout
+        Me.ToolStrip1.ResumeLayout(False)
+        Me.ToolStrip1.PerformLayout
+        Me.TabControl1.ResumeLayout(False)
+        Me.TabPage1.ResumeLayout(False)
+        Me.Panel33.ResumeLayout(False)
+        Me.TabPage2.ResumeLayout(False)
         Me.Panel_Deckblatt.ResumeLayout(False)
         CType(Me.PB_Geb_Logo, System.ComponentModel.ISupportInitialize).EndInit
         CType(Me.PB_Geb_Signatur, System.ComponentModel.ISupportInitialize).EndInit
         CType(Me.PB_DB_Grundriss, System.ComponentModel.ISupportInitialize).EndInit
+        Me.TabPage3.ResumeLayout(False)
         Me.Panel_dSSA.ResumeLayout(False)
         Me.Panel_dSSA.PerformLayout
         CType(Me.PB_d_Sig, System.ComponentModel.ISupportInitialize).EndInit
@@ -9991,6 +9988,9 @@ Partial Class Form_Main
         CType(Me.PB_e_Logo, System.ComponentModel.ISupportInitialize).EndInit
         CType(Me.PB_DEGA, System.ComponentModel.ISupportInitialize).EndInit
         CType(Me.PB_E_Sig, System.ComponentModel.ISupportInitialize).EndInit
+        Me.Panel_Status.ResumeLayout(False)
+        Me.TableLayoutPanel1.ResumeLayout(False)
+        Me.TableLayoutPanel1.PerformLayout
         Me.ResumeLayout(False)
         Me.PerformLayout
 

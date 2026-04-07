@@ -13,12 +13,12 @@ AppUpdatesURL=http://www.stratenschulte-messtechnik.de/
 DefaultDirName={pf}\7Label 2018
 DefaultGroupName=7Label 2018
 AllowNoIcons=yes
-LicenseFile=\\kuf-nas-01\Auftrag\10\105\1050\10500\zo Bearbeitung\SSA_20171219\Lizenzbestimmungen.txt
-OutputDir=\\kuf-nas-01\Auftrag\10\105\1050\10500\zo Bearbeitung\SSA_20171219
+LicenseFile=\\kuf-nas-01\Auftrag\10\105\1050\10500\zo Bearbeitung\SSA_20220609\Lizenzbestimmungen.txt
+OutputDir=\\kuf-nas-01\Auftrag\10\105\1050\10500\zo Bearbeitung\SSA_20220609
 OutputBaseFilename=setup_Schallschutzausweis_7Label_V{#MyDateTimeString} 
 ;20141020
 Password=k34GvGTFV42jr
-SetupIconFile=\\kuf-nas-01\Auftrag\10\105\1050\10500\zo Bearbeitung\SSA_20171219\SSA_Logo.ico
+SetupIconFile=\\kuf-nas-01\Auftrag\10\105\1050\10500\zo Bearbeitung\SSA_20220609\SSA_Logo.ico
 Compression=lzma
 SolidCompression=yes
 PrivilegesRequired=admin
